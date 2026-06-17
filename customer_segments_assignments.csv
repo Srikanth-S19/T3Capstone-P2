@@ -1,0 +1,2401 @@
+customer_id,Segment,recency_days,frequency_180d,monetary_180d,churn_next_60d
+CUST00001,Dormant One-Time Buyers,107,1,362.73,1
+CUST00002,Active Casuals,40,1,581.0,0
+CUST00003,Dormant One-Time Buyers,171,1,649.98,1
+CUST00004,Dormant One-Time Buyers,131,1,1604.04,1
+CUST00005,Core Champions,38,3,1781.9,0
+CUST00006,Frustrated Escalators,51,4,2989.58,0
+CUST00007,Active Casuals,3,1,719.33,0
+CUST00008,Loyal at Risk,47,3,2449.11,0
+CUST00009,Active Casuals,31,1,376.85,0
+CUST00010,Active Casuals,9,1,636.8,0
+CUST00011,Active Casuals,1,1,508.08,0
+CUST00012,Dormant One-Time Buyers,50,1,978.88,1
+CUST00013,Loyal at Risk,61,3,1754.44,0
+CUST00014,High-Intent Abandoners,51,2,1382.39,0
+CUST00015,Active Casuals,35,2,1523.14,0
+CUST00016,Completely Detached,215,0,0.0,1
+CUST00017,Completely Detached,286,0,0.0,1
+CUST00018,Dormant One-Time Buyers,111,1,329.21,1
+CUST00019,Active Casuals,9,2,1598.93,0
+CUST00020,Completely Detached,368,0,0.0,1
+CUST00021,Completely Detached,77,2,1059.3,1
+CUST00022,Active Casuals,29,1,454.06,0
+CUST00023,Active Casuals,21,1,400.98,0
+CUST00024,Active Casuals,4,1,481.35,0
+CUST00025,Dormant One-Time Buyers,165,1,517.97,1
+CUST00026,Loyal at Risk,72,3,3561.39,0
+CUST00027,Dormant One-Time Buyers,70,1,2128.34,0
+CUST00028,Dormant One-Time Buyers,83,1,641.83,0
+CUST00029,Core Champions,18,3,1382.04,0
+CUST00030,Frustrated Escalators,5,5,2819.98,0
+CUST00031,Dormant One-Time Buyers,49,1,672.95,1
+CUST00032,Active Casuals,33,1,694.18,0
+CUST00033,Frustrated Escalators,12,3,1877.69,0
+CUST00034,High-Intent Abandoners,50,2,1460.21,0
+CUST00035,Dormant One-Time Buyers,127,1,779.74,1
+CUST00036,Core Champions,27,4,1737.33,1
+CUST00037,Dormant One-Time Buyers,102,1,435.83,0
+CUST00038,Loyal at Risk,51,3,1955.61,0
+CUST00039,Active Casuals,15,2,1173.55,0
+CUST00040,Dormant One-Time Buyers,154,1,634.73,1
+CUST00041,Dormant One-Time Buyers,54,1,366.99,1
+CUST00042,Frustrated Escalators,87,5,4306.0,0
+CUST00043,Active Casuals,24,1,363.01,0
+CUST00044,Dormant One-Time Buyers,72,1,899.51,0
+CUST00045,Dormant One-Time Buyers,96,1,413.75,1
+CUST00046,Dormant One-Time Buyers,127,1,489.87,1
+CUST00047,Completely Detached,204,0,0.0,1
+CUST00048,Loyal at Risk,61,4,2450.45,0
+CUST00049,Active Casuals,8,1,380.83,0
+CUST00050,Active Casuals,0,2,2026.54,0
+CUST00051,Completely Detached,210,0,0.0,1
+CUST00052,Completely Detached,55,2,1820.53,1
+CUST00053,Frustrated Escalators,25,3,2063.87,0
+CUST00054,Active Casuals,6,1,489.85,0
+CUST00055,Core Champions,3,3,1308.35,0
+CUST00056,Core Champions,9,3,3150.69,0
+CUST00057,Dormant One-Time Buyers,136,1,1713.34,1
+CUST00058,Active Casuals,42,1,644.61,0
+CUST00059,Active Casuals,2,2,1447.55,0
+CUST00060,Dormant One-Time Buyers,145,1,293.22,1
+CUST00061,Core Champions,14,3,1632.4,0
+CUST00062,Core Champions,21,3,2295.98,0
+CUST00063,Completely Detached,216,0,0.0,1
+CUST00064,Active Casuals,2,1,654.93,0
+CUST00065,Active Casuals,6,1,1911.67,0
+CUST00066,Completely Detached,320,0,0.0,1
+CUST00067,Completely Detached,63,2,1246.44,1
+CUST00068,Completely Detached,346,0,0.0,1
+CUST00069,Active Casuals,29,2,874.47,1
+CUST00070,Active Casuals,38,1,542.98,1
+CUST00071,Frustrated Escalators,32,1,2062.5,1
+CUST00072,High-Intent Abandoners,90,2,1697.84,1
+CUST00073,Active Casuals,8,2,1150.72,0
+CUST00074,Active Casuals,7,1,824.34,0
+CUST00075,Core Champions,3,3,1287.45,0
+CUST00076,Active Casuals,20,2,1385.27,0
+CUST00077,Dormant One-Time Buyers,109,1,394.32,1
+CUST00078,Dormant One-Time Buyers,139,1,894.45,1
+CUST00079,Completely Detached,191,0,0.0,1
+CUST00080,High-Intent Abandoners,50,1,1461.68,0
+CUST00081,Core Champions,19,5,3417.32,0
+CUST00082,Completely Detached,254,0,0.0,1
+CUST00083,Completely Detached,89,2,806.87,1
+CUST00084,High-Intent Abandoners,167,1,1273.18,1
+CUST00085,Active Casuals,14,1,1257.8,1
+CUST00086,Core Champions,21,4,1741.15,0
+CUST00087,Active Casuals,44,1,933.58,0
+CUST00088,Completely Detached,98,2,1169.14,1
+CUST00089,Dormant One-Time Buyers,165,1,1513.5,1
+CUST00090,Loyal at Risk,80,4,1966.31,0
+CUST00091,High-Intent Abandoners,90,1,311.34,0
+CUST00092,Active Casuals,21,1,430.85,0
+CUST00093,High-Intent Abandoners,85,1,759.64,1
+CUST00094,Completely Detached,183,0,0.0,1
+CUST00095,Dormant One-Time Buyers,65,1,372.65,1
+CUST00096,Completely Detached,61,2,1414.75,0
+CUST00097,Core Champions,1,3,2946.09,0
+CUST00098,Completely Detached,184,0,0.0,1
+CUST00099,Completely Detached,144,2,1471.51,0
+CUST00100,Dormant One-Time Buyers,70,1,372.37,0
+CUST00101,Completely Detached,108,2,1240.21,1
+CUST00102,Dormant One-Time Buyers,83,1,732.65,0
+CUST00103,Active Casuals,21,1,1469.96,0
+CUST00104,Dormant One-Time Buyers,93,1,955.63,1
+CUST00105,Dormant One-Time Buyers,46,1,2052.43,0
+CUST00106,Dormant One-Time Buyers,61,1,436.15,1
+CUST00107,Active Casuals,12,2,1658.13,0
+CUST00108,Active Casuals,44,1,1074.5,1
+CUST00109,Completely Detached,92,2,1622.28,0
+CUST00110,Frustrated Escalators,35,3,2424.8,1
+CUST00111,Dormant One-Time Buyers,178,1,1135.09,1
+CUST00112,Core Champions,0,4,2225.98,0
+CUST00113,Active Casuals,28,2,1601.31,0
+CUST00114,Completely Detached,239,0,0.0,1
+CUST00115,Dormant One-Time Buyers,159,1,596.54,1
+CUST00116,Dormant One-Time Buyers,143,1,452.08,1
+CUST00117,Completely Detached,123,2,1268.88,1
+CUST00118,Active Casuals,27,1,689.56,0
+CUST00119,Dormant One-Time Buyers,69,1,2019.98,0
+CUST00120,Active Casuals,26,1,261.95,0
+CUST00121,Active Casuals,27,2,2496.03,0
+CUST00122,Completely Detached,106,2,2048.93,1
+CUST00123,Loyal at Risk,102,4,2117.52,0
+CUST00124,Completely Detached,194,0,0.0,1
+CUST00125,Active Casuals,8,2,1698.4,0
+CUST00126,Dormant One-Time Buyers,57,1,919.95,1
+CUST00127,Active Casuals,24,2,729.55,0
+CUST00128,Active Casuals,19,2,1716.68,0
+CUST00129,Loyal at Risk,83,3,3369.08,0
+CUST00130,Dormant One-Time Buyers,88,1,1272.47,0
+CUST00131,Dormant One-Time Buyers,67,1,2157.15,1
+CUST00132,Dormant One-Time Buyers,117,1,1621.76,1
+CUST00133,Loyal at Risk,54,6,4776.26,0
+CUST00134,Active Casuals,35,2,1527.11,0
+CUST00135,Completely Detached,333,0,0.0,1
+CUST00136,Dormant One-Time Buyers,71,1,514.9,1
+CUST00137,Completely Detached,177,2,1035.87,1
+CUST00138,Dormant One-Time Buyers,61,1,905.11,0
+CUST00139,Frustrated Escalators,28,2,1715.4,0
+CUST00140,Frustrated Escalators,6,3,3416.05,0
+CUST00141,Active Casuals,28,1,647.85,0
+CUST00142,Dormant One-Time Buyers,169,1,369.26,1
+CUST00143,Core Champions,32,3,4028.8,0
+CUST00144,Completely Detached,86,2,928.58,0
+CUST00145,Active Casuals,30,1,502.35,1
+CUST00146,Dormant One-Time Buyers,108,1,986.21,0
+CUST00147,Loyal at Risk,84,3,2809.32,0
+CUST00148,Core Champions,4,3,1990.51,0
+CUST00149,Active Casuals,8,1,787.94,0
+CUST00150,Active Casuals,45,2,1008.65,0
+CUST00151,Loyal at Risk,62,3,2844.17,0
+CUST00152,Frustrated Escalators,46,3,2730.26,0
+CUST00153,Active Casuals,3,1,977.12,0
+CUST00154,Core Champions,10,4,3935.38,0
+CUST00155,Core Champions,2,3,2024.8,0
+CUST00156,Active Casuals,34,2,4241.75,0
+CUST00157,Active Casuals,0,1,376.83,1
+CUST00158,Dormant One-Time Buyers,155,1,812.34,1
+CUST00159,Completely Detached,474,0,0.0,1
+CUST00160,Dormant One-Time Buyers,177,1,433.18,1
+CUST00161,Core Champions,20,3,1738.05,0
+CUST00162,Completely Detached,91,2,1194.59,1
+CUST00163,Dormant One-Time Buyers,70,1,275.41,0
+CUST00164,Completely Detached,222,0,0.0,1
+CUST00165,Loyal at Risk,103,3,1825.77,0
+CUST00166,Active Casuals,15,1,1269.41,0
+CUST00167,Completely Detached,219,0,0.0,1
+CUST00168,Completely Detached,85,2,2194.93,0
+CUST00169,Completely Detached,222,0,0.0,1
+CUST00170,Active Casuals,9,2,1708.22,0
+CUST00171,Active Casuals,12,1,1077.78,0
+CUST00172,Active Casuals,8,1,1366.0,0
+CUST00173,High-Intent Abandoners,79,1,225.12,0
+CUST00174,High-Intent Abandoners,86,1,168.97,0
+CUST00175,Completely Detached,59,2,1378.77,1
+CUST00176,Core Champions,37,3,3830.31,0
+CUST00177,Dormant One-Time Buyers,82,1,255.04,0
+CUST00178,Frustrated Escalators,5,2,1583.88,0
+CUST00179,Frustrated Escalators,38,3,1585.62,0
+CUST00180,Completely Detached,96,2,1570.85,1
+CUST00181,Active Casuals,6,1,1107.73,0
+CUST00182,Active Casuals,31,1,305.3,0
+CUST00183,Dormant One-Time Buyers,152,1,1689.98,1
+CUST00184,Core Champions,14,3,2456.91,1
+CUST00185,Completely Detached,114,2,866.52,0
+CUST00186,Active Casuals,41,1,714.65,0
+CUST00187,Dormant One-Time Buyers,149,1,491.11,0
+CUST00188,Active Casuals,29,2,1880.31,1
+CUST00189,Dormant One-Time Buyers,140,1,574.39,0
+CUST00190,Frustrated Escalators,6,1,482.88,0
+CUST00191,Active Casuals,28,1,149.0,0
+CUST00192,Loyal at Risk,55,3,2263.95,0
+CUST00193,Dormant One-Time Buyers,157,1,424.74,1
+CUST00194,Loyal at Risk,80,3,2967.67,0
+CUST00195,Frustrated Escalators,23,1,654.27,0
+CUST00196,Frustrated Escalators,24,2,1272.38,1
+CUST00197,Frustrated Escalators,15,2,2989.16,0
+CUST00198,Core Champions,37,4,4324.83,0
+CUST00199,Frustrated Escalators,6,4,3273.56,0
+CUST00200,Core Champions,15,3,3726.66,0
+CUST00201,Dormant One-Time Buyers,93,1,598.21,1
+CUST00202,High-Intent Abandoners,141,1,1220.26,0
+CUST00203,Completely Detached,114,2,743.35,1
+CUST00204,Active Casuals,42,1,519.21,0
+CUST00205,Core Champions,30,3,1548.05,0
+CUST00206,Completely Detached,118,2,831.29,1
+CUST00207,Active Casuals,18,1,193.1,1
+CUST00208,Loyal at Risk,91,4,3282.3,1
+CUST00209,Completely Detached,279,0,0.0,1
+CUST00210,Dormant One-Time Buyers,128,1,409.67,1
+CUST00211,Completely Detached,90,2,3032.55,0
+CUST00212,Completely Detached,204,0,0.0,1
+CUST00213,Dormant One-Time Buyers,86,1,1266.34,1
+CUST00214,Dormant One-Time Buyers,64,1,1427.16,1
+CUST00215,Active Casuals,34,1,646.51,1
+CUST00216,Frustrated Escalators,48,1,1349.42,1
+CUST00217,Completely Detached,79,2,861.18,1
+CUST00218,Active Casuals,23,1,713.95,0
+CUST00219,Completely Detached,154,2,1225.24,1
+CUST00220,Active Casuals,25,2,745.67,0
+CUST00221,Active Casuals,7,2,781.03,0
+CUST00222,Completely Detached,186,0,0.0,1
+CUST00223,Dormant One-Time Buyers,103,1,757.58,1
+CUST00224,Dormant One-Time Buyers,89,1,747.2,0
+CUST00225,Completely Detached,88,2,2563.85,1
+CUST00226,Loyal at Risk,54,3,2345.42,0
+CUST00227,Dormant One-Time Buyers,153,1,1070.42,1
+CUST00228,Loyal at Risk,82,3,1343.2,1
+CUST00229,Dormant One-Time Buyers,92,1,558.95,1
+CUST00230,Core Champions,37,6,6235.96,0
+CUST00231,Active Casuals,23,1,397.92,0
+CUST00232,Dormant One-Time Buyers,55,1,786.26,0
+CUST00233,Completely Detached,361,0,0.0,1
+CUST00234,Active Casuals,17,2,1421.1,0
+CUST00235,Dormant One-Time Buyers,125,1,556.26,0
+CUST00236,Dormant One-Time Buyers,62,1,782.89,0
+CUST00237,Core Champions,15,4,3607.29,0
+CUST00238,Dormant One-Time Buyers,78,1,643.9,0
+CUST00239,Completely Detached,320,0,0.0,1
+CUST00240,Completely Detached,56,2,2277.31,0
+CUST00241,Active Casuals,6,2,2710.93,0
+CUST00242,Loyal at Risk,82,3,2195.42,0
+CUST00243,Dormant One-Time Buyers,69,1,444.6,1
+CUST00244,Completely Detached,144,2,2449.86,1
+CUST00245,Completely Detached,73,2,1245.78,0
+CUST00246,Frustrated Escalators,52,2,852.1,0
+CUST00247,Completely Detached,57,2,937.32,1
+CUST00248,Loyal at Risk,71,3,1182.12,0
+CUST00249,Dormant One-Time Buyers,162,1,244.33,1
+CUST00250,Active Casuals,35,1,837.19,0
+CUST00251,Frustrated Escalators,41,1,966.73,1
+CUST00252,Completely Detached,190,0,0.0,1
+CUST00253,Completely Detached,191,0,0.0,1
+CUST00254,Completely Detached,183,0,0.0,1
+CUST00255,Core Champions,22,4,2792.14,0
+CUST00256,Completely Detached,181,0,0.0,1
+CUST00257,Completely Detached,55,2,1042.47,0
+CUST00258,Core Champions,42,3,2284.5,0
+CUST00259,Completely Detached,192,0,0.0,1
+CUST00260,Active Casuals,2,2,1820.81,0
+CUST00261,Dormant One-Time Buyers,51,1,350.44,0
+CUST00262,Active Casuals,9,2,1318.44,0
+CUST00263,Frustrated Escalators,25,3,1618.39,0
+CUST00264,Active Casuals,31,2,671.1,1
+CUST00265,High-Intent Abandoners,77,1,510.24,0
+CUST00266,Completely Detached,158,2,2193.55,1
+CUST00267,Active Casuals,29,1,441.97,1
+CUST00268,Active Casuals,9,2,1517.09,0
+CUST00269,Core Champions,30,3,2563.93,0
+CUST00270,High-Intent Abandoners,75,2,968.72,0
+CUST00271,Active Casuals,32,2,1421.17,0
+CUST00272,Core Champions,12,5,3882.03,0
+CUST00273,Core Champions,13,5,4433.41,0
+CUST00274,Dormant One-Time Buyers,71,1,695.0,0
+CUST00275,Completely Detached,241,0,0.0,1
+CUST00276,Completely Detached,47,2,3495.3,0
+CUST00277,Active Casuals,2,1,304.61,0
+CUST00278,Dormant One-Time Buyers,69,1,339.56,1
+CUST00279,Core Champions,12,3,2035.77,0
+CUST00280,Active Casuals,10,2,1858.49,0
+CUST00281,Active Casuals,35,2,1161.06,1
+CUST00282,Completely Detached,296,0,0.0,1
+CUST00283,Frustrated Escalators,18,3,2546.58,0
+CUST00284,Completely Detached,291,0,0.0,1
+CUST00285,Active Casuals,13,2,1070.21,0
+CUST00286,Completely Detached,369,0,0.0,1
+CUST00287,High-Intent Abandoners,69,2,2536.41,0
+CUST00288,Completely Detached,110,2,1096.1,1
+CUST00289,Active Casuals,5,2,811.06,0
+CUST00290,Active Casuals,9,1,251.16,0
+CUST00291,Frustrated Escalators,58,1,1708.29,1
+CUST00292,Active Casuals,43,1,657.91,0
+CUST00293,Completely Detached,230,0,0.0,1
+CUST00294,High-Intent Abandoners,102,1,1714.42,0
+CUST00295,Active Casuals,16,1,556.31,0
+CUST00296,Dormant One-Time Buyers,132,1,560.55,1
+CUST00297,Dormant One-Time Buyers,154,1,1130.29,1
+CUST00298,High-Intent Abandoners,201,0,0.0,1
+CUST00299,Completely Detached,343,0,0.0,1
+CUST00300,Active Casuals,5,1,459.9,0
+CUST00301,Frustrated Escalators,9,2,1279.6,0
+CUST00302,Completely Detached,148,2,1740.35,1
+CUST00303,Completely Detached,48,2,1965.56,0
+CUST00304,Completely Detached,87,2,1687.98,1
+CUST00305,Dormant One-Time Buyers,166,1,531.59,1
+CUST00306,Frustrated Escalators,19,3,2579.16,0
+CUST00307,Active Casuals,32,1,307.42,1
+CUST00308,Completely Detached,66,2,1535.15,0
+CUST00309,Active Casuals,8,1,1014.02,1
+CUST00310,Frustrated Escalators,22,1,578.27,0
+CUST00311,Dormant One-Time Buyers,48,1,1336.82,1
+CUST00312,Dormant One-Time Buyers,64,1,486.27,1
+CUST00313,Dormant One-Time Buyers,162,1,769.77,1
+CUST00314,Active Casuals,16,1,560.98,1
+CUST00315,Core Champions,17,6,6768.08,0
+CUST00316,Completely Detached,97,2,1079.82,1
+CUST00317,Dormant One-Time Buyers,100,1,1353.24,1
+CUST00318,Completely Detached,47,2,1908.68,0
+CUST00319,Dormant One-Time Buyers,147,1,460.74,1
+CUST00320,Core Champions,25,3,1395.26,0
+CUST00321,Completely Detached,116,2,1114.17,1
+CUST00322,Core Champions,4,5,3351.86,0
+CUST00323,Active Casuals,5,2,2509.86,0
+CUST00324,Completely Detached,274,0,0.0,1
+CUST00325,Core Champions,44,3,3542.89,0
+CUST00326,Dormant One-Time Buyers,124,1,471.14,1
+CUST00327,Active Casuals,2,1,367.29,1
+CUST00328,Completely Detached,322,0,0.0,1
+CUST00329,Active Casuals,1,1,299.28,0
+CUST00330,Loyal at Risk,74,3,1307.8,0
+CUST00331,Dormant One-Time Buyers,151,1,505.92,1
+CUST00332,Frustrated Escalators,24,2,2059.8,0
+CUST00333,Dormant One-Time Buyers,75,1,870.15,0
+CUST00334,Dormant One-Time Buyers,85,1,731.49,1
+CUST00335,Completely Detached,148,2,1328.14,0
+CUST00336,Active Casuals,29,2,1156.25,0
+CUST00337,Frustrated Escalators,7,2,1887.73,1
+CUST00338,Active Casuals,12,1,887.38,0
+CUST00339,Dormant One-Time Buyers,92,1,465.18,0
+CUST00340,Loyal at Risk,46,3,1900.4,0
+CUST00341,Active Casuals,19,1,790.16,0
+CUST00342,Active Casuals,1,2,2309.31,0
+CUST00343,High-Intent Abandoners,94,1,410.91,0
+CUST00344,Completely Detached,189,0,0.0,0
+CUST00345,Core Champions,3,3,3946.38,0
+CUST00346,High-Intent Abandoners,72,1,494.2,0
+CUST00347,Completely Detached,184,0,0.0,1
+CUST00348,Core Champions,1,3,2509.74,0
+CUST00349,Loyal at Risk,74,3,2183.21,0
+CUST00350,Active Casuals,41,1,537.51,0
+CUST00351,Core Champions,9,3,2713.22,0
+CUST00352,Active Casuals,27,1,1000.77,0
+CUST00353,Completely Detached,118,2,753.92,1
+CUST00354,Active Casuals,36,2,1158.36,0
+CUST00355,Dormant One-Time Buyers,171,1,715.18,1
+CUST00356,Core Champions,7,4,2192.57,0
+CUST00357,Active Casuals,42,1,513.15,1
+CUST00358,Completely Detached,101,2,1523.36,1
+CUST00359,Core Champions,3,3,2276.09,0
+CUST00360,Active Casuals,2,1,1731.67,0
+CUST00361,Dormant One-Time Buyers,169,1,361.04,1
+CUST00362,Core Champions,23,3,1795.3,0
+CUST00363,Active Casuals,27,1,413.99,0
+CUST00364,Completely Detached,359,0,0.0,1
+CUST00365,High-Intent Abandoners,158,1,1015.06,1
+CUST00366,Completely Detached,92,2,3930.92,0
+CUST00367,Completely Detached,212,0,0.0,1
+CUST00368,Dormant One-Time Buyers,55,1,348.81,1
+CUST00369,Dormant One-Time Buyers,71,1,910.05,1
+CUST00370,Dormant One-Time Buyers,172,1,452.14,1
+CUST00371,Dormant One-Time Buyers,124,1,912.11,1
+CUST00372,Dormant One-Time Buyers,56,1,431.11,0
+CUST00373,High-Intent Abandoners,73,2,1612.89,1
+CUST00374,Completely Detached,219,0,0.0,1
+CUST00375,Frustrated Escalators,85,2,812.45,1
+CUST00376,Active Casuals,45,2,1345.22,1
+CUST00377,Loyal at Risk,80,3,1386.54,1
+CUST00378,Dormant One-Time Buyers,99,1,1622.32,1
+CUST00379,Dormant One-Time Buyers,75,1,538.25,1
+CUST00380,Core Champions,39,3,1274.45,0
+CUST00381,Completely Detached,182,0,0.0,1
+CUST00382,Active Casuals,45,2,766.55,0
+CUST00383,Frustrated Escalators,8,5,2977.28,0
+CUST00384,Active Casuals,26,1,470.31,0
+CUST00385,Loyal at Risk,63,3,1877.75,0
+CUST00386,Active Casuals,0,2,1407.41,0
+CUST00387,Active Casuals,40,1,721.21,0
+CUST00388,Active Casuals,37,1,528.39,1
+CUST00389,Frustrated Escalators,14,5,3373.19,0
+CUST00390,Frustrated Escalators,54,2,1639.43,1
+CUST00391,Active Casuals,1,2,2384.79,0
+CUST00392,Dormant One-Time Buyers,133,1,716.98,1
+CUST00393,Active Casuals,12,2,2231.04,0
+CUST00394,Active Casuals,1,1,404.19,0
+CUST00395,Active Casuals,35,1,633.86,0
+CUST00396,Frustrated Escalators,10,5,3031.78,0
+CUST00397,Dormant One-Time Buyers,79,1,1203.27,1
+CUST00398,Frustrated Escalators,8,3,2505.73,0
+CUST00399,Completely Detached,262,0,0.0,1
+CUST00400,Active Casuals,44,1,402.05,0
+CUST00401,Dormant One-Time Buyers,66,1,568.99,0
+CUST00402,Dormant One-Time Buyers,132,1,192.19,1
+CUST00403,Active Casuals,21,2,2029.32,0
+CUST00404,Completely Detached,193,0,0.0,1
+CUST00405,Frustrated Escalators,2,1,282.03,1
+CUST00406,Core Champions,10,3,997.27,0
+CUST00407,Active Casuals,18,1,1569.01,0
+CUST00408,Active Casuals,40,1,729.14,0
+CUST00409,Loyal at Risk,58,3,1404.08,1
+CUST00410,Active Casuals,1,2,1365.22,0
+CUST00411,Completely Detached,253,0,0.0,1
+CUST00412,Completely Detached,529,0,0.0,1
+CUST00413,Active Casuals,26,1,220.96,0
+CUST00414,Active Casuals,3,1,311.44,1
+CUST00415,Dormant One-Time Buyers,120,1,1236.13,1
+CUST00416,Active Casuals,28,2,1020.28,0
+CUST00417,Dormant One-Time Buyers,151,1,611.96,1
+CUST00418,Frustrated Escalators,5,2,1919.75,0
+CUST00419,High-Intent Abandoners,98,2,1795.1,1
+CUST00420,Active Casuals,18,1,1380.99,0
+CUST00421,Active Casuals,0,1,1547.12,0
+CUST00422,Dormant One-Time Buyers,125,1,664.17,1
+CUST00423,Completely Detached,135,2,1922.89,1
+CUST00424,Dormant One-Time Buyers,113,1,625.54,1
+CUST00425,High-Intent Abandoners,113,2,1502.44,0
+CUST00426,Dormant One-Time Buyers,77,1,718.2,1
+CUST00427,Active Casuals,1,2,331.53,1
+CUST00428,Completely Detached,74,2,810.98,0
+CUST00429,Active Casuals,6,1,432.48,0
+CUST00430,Core Champions,22,3,2369.81,0
+CUST00431,Completely Detached,154,2,903.65,1
+CUST00432,High-Intent Abandoners,112,2,2306.14,1
+CUST00433,Active Casuals,36,2,1032.26,0
+CUST00434,Completely Detached,293,0,0.0,0
+CUST00435,Completely Detached,200,0,0.0,1
+CUST00436,Loyal at Risk,49,3,2100.42,0
+CUST00437,Dormant One-Time Buyers,151,1,729.22,0
+CUST00438,Frustrated Escalators,64,3,2466.39,1
+CUST00439,Dormant One-Time Buyers,119,1,501.55,1
+CUST00440,Frustrated Escalators,64,1,325.03,1
+CUST00441,Completely Detached,211,0,0.0,1
+CUST00442,Loyal at Risk,69,3,1148.99,1
+CUST00443,Completely Detached,265,0,0.0,1
+CUST00444,Completely Detached,232,0,0.0,1
+CUST00445,Active Casuals,26,1,1594.8,0
+CUST00446,Active Casuals,26,1,521.16,1
+CUST00447,Frustrated Escalators,36,6,2647.85,0
+CUST00448,Dormant One-Time Buyers,136,1,678.51,1
+CUST00449,Completely Detached,209,0,0.0,1
+CUST00450,Active Casuals,44,1,862.9,0
+CUST00451,Active Casuals,29,2,2306.23,0
+CUST00452,Completely Detached,256,0,0.0,1
+CUST00453,Core Champions,17,4,3032.93,0
+CUST00454,Frustrated Escalators,13,3,1507.78,0
+CUST00455,Completely Detached,273,0,0.0,1
+CUST00456,Dormant One-Time Buyers,147,1,1052.09,1
+CUST00457,Completely Detached,321,0,0.0,1
+CUST00458,Active Casuals,4,2,1371.81,0
+CUST00459,Completely Detached,237,0,0.0,1
+CUST00460,Core Champions,19,5,3252.95,0
+CUST00461,Completely Detached,194,0,0.0,1
+CUST00462,Active Casuals,35,1,744.65,1
+CUST00463,Core Champions,29,4,5048.68,0
+CUST00464,Loyal at Risk,106,3,1513.01,1
+CUST00465,Dormant One-Time Buyers,177,1,1298.74,1
+CUST00466,Core Champions,25,5,3048.01,0
+CUST00467,Active Casuals,3,1,487.76,0
+CUST00468,Completely Detached,198,0,0.0,1
+CUST00469,Core Champions,19,3,1886.95,0
+CUST00470,Dormant One-Time Buyers,166,1,218.29,1
+CUST00471,Dormant One-Time Buyers,126,1,307.23,1
+CUST00472,Dormant One-Time Buyers,114,1,1728.07,0
+CUST00473,Completely Detached,121,2,1291.76,1
+CUST00474,Core Champions,22,3,1652.35,0
+CUST00475,Active Casuals,39,2,822.87,0
+CUST00476,Dormant One-Time Buyers,140,1,335.33,1
+CUST00477,Completely Detached,60,2,1480.16,0
+CUST00478,Active Casuals,31,2,862.04,0
+CUST00479,Completely Detached,269,0,0.0,1
+CUST00480,Dormant One-Time Buyers,148,1,491.6,1
+CUST00481,Active Casuals,43,2,934.12,0
+CUST00482,Active Casuals,32,1,961.86,0
+CUST00483,Completely Detached,107,2,1258.46,0
+CUST00484,Frustrated Escalators,62,2,1741.75,0
+CUST00485,Completely Detached,228,0,0.0,1
+CUST00486,Active Casuals,44,1,810.16,0
+CUST00487,Active Casuals,29,1,617.91,0
+CUST00488,Completely Detached,217,0,0.0,1
+CUST00489,High-Intent Abandoners,210,0,0.0,1
+CUST00490,Active Casuals,7,1,557.54,0
+CUST00491,Frustrated Escalators,97,1,540.89,0
+CUST00492,Dormant One-Time Buyers,61,1,509.57,0
+CUST00493,High-Intent Abandoners,108,2,1757.06,1
+CUST00494,Active Casuals,11,1,660.15,0
+CUST00495,Active Casuals,45,2,2001.59,0
+CUST00496,Active Casuals,35,1,1586.18,0
+CUST00497,Dormant One-Time Buyers,159,1,1724.62,1
+CUST00498,Active Casuals,24,2,970.31,0
+CUST00499,Active Casuals,18,1,1553.47,0
+CUST00500,Active Casuals,43,2,2352.5,0
+CUST00501,Frustrated Escalators,20,4,2834.75,0
+CUST00502,Active Casuals,17,2,1615.24,0
+CUST00503,Frustrated Escalators,48,3,2246.7,0
+CUST00504,Active Casuals,15,1,1602.01,0
+CUST00505,Dormant One-Time Buyers,125,1,1027.23,0
+CUST00506,Core Champions,38,3,2912.1,0
+CUST00507,Dormant One-Time Buyers,120,1,2716.4,1
+CUST00508,Dormant One-Time Buyers,148,1,717.51,0
+CUST00509,Active Casuals,21,1,954.21,0
+CUST00510,Dormant One-Time Buyers,162,1,531.36,1
+CUST00511,Frustrated Escalators,5,2,1447.75,0
+CUST00512,Core Champions,16,4,2468.63,1
+CUST00513,Core Champions,27,4,2536.83,0
+CUST00514,Dormant One-Time Buyers,93,1,1687.55,1
+CUST00515,Active Casuals,6,2,1540.13,0
+CUST00516,Active Casuals,27,1,623.59,1
+CUST00517,Dormant One-Time Buyers,59,1,612.95,0
+CUST00518,Active Casuals,23,1,226.9,0
+CUST00519,Dormant One-Time Buyers,81,1,412.42,0
+CUST00520,Active Casuals,2,1,503.98,0
+CUST00521,Frustrated Escalators,42,6,2945.06,0
+CUST00522,Completely Detached,462,0,0.0,1
+CUST00523,Active Casuals,29,1,921.24,0
+CUST00524,Active Casuals,11,1,1453.6,1
+CUST00525,Completely Detached,220,0,0.0,1
+CUST00526,Active Casuals,2,1,1131.41,0
+CUST00527,Dormant One-Time Buyers,113,1,1920.65,0
+CUST00528,Active Casuals,14,1,556.1,0
+CUST00529,High-Intent Abandoners,63,1,1129.52,0
+CUST00530,Completely Detached,57,2,1840.55,0
+CUST00531,Active Casuals,43,2,648.41,1
+CUST00532,Dormant One-Time Buyers,118,1,880.45,1
+CUST00533,Frustrated Escalators,4,1,149.0,0
+CUST00534,Completely Detached,74,2,1020.2,1
+CUST00535,Dormant One-Time Buyers,138,1,192.93,1
+CUST00536,Loyal at Risk,55,4,4432.75,0
+CUST00537,Active Casuals,2,1,447.58,0
+CUST00538,Completely Detached,70,2,1306.09,0
+CUST00539,Loyal at Risk,65,3,4301.82,0
+CUST00540,Completely Detached,56,2,718.07,0
+CUST00541,Loyal at Risk,132,4,2894.17,0
+CUST00542,Dormant One-Time Buyers,54,1,576.88,0
+CUST00543,Completely Detached,197,0,0.0,1
+CUST00544,Dormant One-Time Buyers,85,1,757.57,1
+CUST00545,Active Casuals,1,1,603.57,0
+CUST00546,Active Casuals,3,2,2127.37,0
+CUST00547,Active Casuals,39,1,1001.24,0
+CUST00548,High-Intent Abandoners,165,1,858.7,0
+CUST00549,Completely Detached,132,2,1035.57,1
+CUST00550,Active Casuals,11,1,525.8,0
+CUST00551,Active Casuals,25,1,470.34,0
+CUST00552,Active Casuals,4,1,567.45,0
+CUST00553,Completely Detached,293,0,0.0,1
+CUST00554,Active Casuals,7,2,750.58,0
+CUST00555,Frustrated Escalators,45,2,1122.75,0
+CUST00556,Active Casuals,26,1,936.16,1
+CUST00557,Active Casuals,16,2,977.03,0
+CUST00558,Completely Detached,399,0,0.0,1
+CUST00559,Active Casuals,1,1,469.57,0
+CUST00560,Completely Detached,231,0,0.0,1
+CUST00561,Active Casuals,4,1,256.33,0
+CUST00562,Completely Detached,259,0,0.0,1
+CUST00563,Dormant One-Time Buyers,105,1,463.49,1
+CUST00564,Dormant One-Time Buyers,130,1,584.7,1
+CUST00565,Active Casuals,39,1,275.55,0
+CUST00566,Active Casuals,22,1,657.76,0
+CUST00567,Active Casuals,3,2,1674.78,0
+CUST00568,Active Casuals,34,1,482.12,1
+CUST00569,High-Intent Abandoners,113,1,430.0,0
+CUST00570,Dormant One-Time Buyers,168,1,976.72,1
+CUST00571,Active Casuals,32,1,598.14,0
+CUST00572,Loyal at Risk,51,4,2434.63,1
+CUST00573,Loyal at Risk,125,3,1879.54,1
+CUST00574,Core Champions,5,6,5505.69,0
+CUST00575,Dormant One-Time Buyers,83,1,548.72,1
+CUST00576,Dormant One-Time Buyers,46,1,470.46,1
+CUST00577,Completely Detached,72,2,1058.36,0
+CUST00578,Completely Detached,376,0,0.0,1
+CUST00579,Active Casuals,10,1,301.68,1
+CUST00580,Dormant One-Time Buyers,74,1,713.84,0
+CUST00581,Completely Detached,76,2,1527.79,1
+CUST00582,Completely Detached,286,0,0.0,1
+CUST00583,Completely Detached,263,0,0.0,1
+CUST00584,Dormant One-Time Buyers,83,1,591.05,1
+CUST00585,Completely Detached,113,2,967.27,0
+CUST00586,Dormant One-Time Buyers,128,1,371.62,1
+CUST00587,Active Casuals,18,1,275.79,0
+CUST00588,Dormant One-Time Buyers,76,1,649.95,0
+CUST00589,Dormant One-Time Buyers,71,1,479.6,1
+CUST00590,Dormant One-Time Buyers,140,1,515.92,1
+CUST00591,Dormant One-Time Buyers,69,1,865.39,1
+CUST00592,Active Casuals,20,1,627.36,1
+CUST00593,Frustrated Escalators,29,4,2441.17,0
+CUST00594,Dormant One-Time Buyers,91,1,448.78,1
+CUST00595,Core Champions,20,3,1431.75,0
+CUST00596,Dormant One-Time Buyers,50,1,503.66,1
+CUST00597,Frustrated Escalators,52,1,1256.0,1
+CUST00598,Active Casuals,7,1,545.96,0
+CUST00599,Completely Detached,169,2,2008.74,0
+CUST00600,Completely Detached,263,0,0.0,1
+CUST00601,High-Intent Abandoners,70,1,537.85,1
+CUST00602,Dormant One-Time Buyers,91,1,171.18,1
+CUST00603,Frustrated Escalators,10,6,3515.31,0
+CUST00604,Dormant One-Time Buyers,90,1,761.72,0
+CUST00605,High-Intent Abandoners,160,2,1049.15,1
+CUST00606,Dormant One-Time Buyers,120,1,240.15,1
+CUST00607,Completely Detached,249,0,0.0,1
+CUST00608,Active Casuals,27,2,1397.1,0
+CUST00609,Core Champions,6,5,4581.16,0
+CUST00610,Frustrated Escalators,22,3,3213.04,0
+CUST00611,Completely Detached,235,0,0.0,1
+CUST00612,Completely Detached,48,2,2120.98,1
+CUST00613,Frustrated Escalators,4,4,2969.31,0
+CUST00614,Completely Detached,196,0,0.0,1
+CUST00615,Frustrated Escalators,34,1,446.03,1
+CUST00616,Active Casuals,36,2,1139.91,1
+CUST00617,Core Champions,14,6,4116.99,0
+CUST00618,Completely Detached,92,2,1570.53,0
+CUST00619,Active Casuals,2,2,925.36,0
+CUST00620,Frustrated Escalators,90,1,449.48,0
+CUST00621,Dormant One-Time Buyers,92,1,348.53,1
+CUST00622,Dormant One-Time Buyers,180,1,1369.13,1
+CUST00623,Loyal at Risk,108,4,1945.71,0
+CUST00624,Completely Detached,232,0,0.0,1
+CUST00625,Loyal at Risk,66,3,1716.26,1
+CUST00626,Active Casuals,9,2,1214.38,0
+CUST00627,Dormant One-Time Buyers,75,1,403.11,1
+CUST00628,Frustrated Escalators,59,1,232.57,0
+CUST00629,Active Casuals,44,1,442.4,0
+CUST00630,High-Intent Abandoners,93,2,1967.63,0
+CUST00631,Loyal at Risk,68,3,1238.87,1
+CUST00632,Dormant One-Time Buyers,61,1,1078.63,1
+CUST00633,Active Casuals,33,1,1619.36,0
+CUST00634,Completely Detached,118,2,727.14,1
+CUST00635,Dormant One-Time Buyers,134,1,1016.46,1
+CUST00636,Completely Detached,72,2,2158.95,0
+CUST00637,Dormant One-Time Buyers,60,1,928.75,0
+CUST00638,Dormant One-Time Buyers,173,1,300.91,1
+CUST00639,Completely Detached,369,0,0.0,1
+CUST00640,Dormant One-Time Buyers,130,1,641.86,1
+CUST00641,Core Champions,35,3,1518.18,0
+CUST00642,Core Champions,18,3,1654.45,0
+CUST00643,High-Intent Abandoners,155,1,1091.34,1
+CUST00644,Completely Detached,78,2,715.36,1
+CUST00645,Completely Detached,252,0,0.0,1
+CUST00646,Dormant One-Time Buyers,117,1,624.08,0
+CUST00647,Dormant One-Time Buyers,64,1,507.52,1
+CUST00648,Active Casuals,31,1,1298.17,0
+CUST00649,High-Intent Abandoners,124,1,364.41,1
+CUST00650,Completely Detached,59,2,2193.25,1
+CUST00651,Active Casuals,34,2,2189.98,0
+CUST00652,Completely Detached,75,2,2138.43,0
+CUST00653,Active Casuals,32,2,2037.83,0
+CUST00654,Frustrated Escalators,8,4,4671.99,0
+CUST00655,Dormant One-Time Buyers,79,1,631.53,0
+CUST00656,High-Intent Abandoners,67,2,1360.96,0
+CUST00657,Completely Detached,63,2,674.97,1
+CUST00658,Completely Detached,219,0,0.0,1
+CUST00659,Active Casuals,16,1,883.27,0
+CUST00660,Active Casuals,43,1,573.43,0
+CUST00661,Dormant One-Time Buyers,180,1,415.44,1
+CUST00662,Dormant One-Time Buyers,124,1,852.96,1
+CUST00663,Loyal at Risk,64,3,1861.9,1
+CUST00664,Active Casuals,20,1,237.27,0
+CUST00665,Frustrated Escalators,35,3,1936.8,0
+CUST00666,Active Casuals,3,1,540.99,0
+CUST00667,Active Casuals,25,2,1406.34,0
+CUST00668,Active Casuals,42,2,952.41,1
+CUST00669,Loyal at Risk,57,3,2774.76,0
+CUST00670,Completely Detached,242,0,0.0,1
+CUST00671,Core Champions,2,3,2568.33,0
+CUST00672,High-Intent Abandoners,141,1,434.37,1
+CUST00673,Dormant One-Time Buyers,118,1,1297.2,1
+CUST00674,Loyal at Risk,56,5,2521.51,1
+CUST00675,Completely Detached,130,2,4218.15,0
+CUST00676,Active Casuals,6,1,714.17,0
+CUST00677,Active Casuals,6,1,291.61,0
+CUST00678,Completely Detached,196,0,0.0,1
+CUST00679,Loyal at Risk,83,3,2474.75,0
+CUST00680,Completely Detached,215,0,0.0,1
+CUST00681,Completely Detached,211,0,0.0,1
+CUST00682,Active Casuals,19,1,1238.23,0
+CUST00683,Core Champions,0,3,3422.7,0
+CUST00684,Dormant One-Time Buyers,140,1,547.13,1
+CUST00685,Active Casuals,2,1,1158.09,0
+CUST00686,High-Intent Abandoners,127,1,318.48,1
+CUST00687,Loyal at Risk,117,3,2804.77,1
+CUST00688,Frustrated Escalators,13,4,2214.44,0
+CUST00689,Loyal at Risk,70,4,4514.31,0
+CUST00690,Core Champions,4,3,3098.92,0
+CUST00691,High-Intent Abandoners,61,2,1222.65,0
+CUST00692,Dormant One-Time Buyers,58,1,269.14,1
+CUST00693,Dormant One-Time Buyers,147,1,804.56,1
+CUST00694,High-Intent Abandoners,74,1,345.14,1
+CUST00695,Completely Detached,198,0,0.0,1
+CUST00696,Active Casuals,40,2,796.15,0
+CUST00697,Completely Detached,247,0,0.0,0
+CUST00698,Frustrated Escalators,14,3,2572.72,0
+CUST00699,Loyal at Risk,47,4,2191.51,0
+CUST00700,Dormant One-Time Buyers,49,1,345.91,0
+CUST00701,Dormant One-Time Buyers,122,1,892.63,1
+CUST00702,Frustrated Escalators,77,1,357.55,1
+CUST00703,Dormant One-Time Buyers,104,1,360.06,1
+CUST00704,Active Casuals,22,2,1084.34,1
+CUST00705,Active Casuals,12,1,872.61,1
+CUST00706,Active Casuals,2,1,439.07,0
+CUST00707,High-Intent Abandoners,189,0,0.0,0
+CUST00708,Frustrated Escalators,45,4,2683.09,0
+CUST00709,Dormant One-Time Buyers,129,1,1966.47,1
+CUST00710,Core Champions,16,4,2426.17,0
+CUST00711,Core Champions,19,5,4117.05,0
+CUST00712,Active Casuals,4,1,676.24,0
+CUST00713,Frustrated Escalators,3,4,3625.93,0
+CUST00714,Core Champions,40,3,1036.94,0
+CUST00715,Core Champions,25,3,954.63,0
+CUST00716,Core Champions,6,3,1449.24,0
+CUST00717,Active Casuals,0,1,884.85,0
+CUST00718,Dormant One-Time Buyers,117,1,348.64,1
+CUST00719,Dormant One-Time Buyers,168,1,461.68,0
+CUST00720,Completely Detached,291,0,0.0,1
+CUST00721,Active Casuals,14,1,1856.99,0
+CUST00722,Active Casuals,30,1,256.54,1
+CUST00723,Dormant One-Time Buyers,69,1,546.81,1
+CUST00724,Active Casuals,8,2,1014.94,0
+CUST00725,Completely Detached,141,2,950.51,1
+CUST00726,Loyal at Risk,98,4,4849.51,0
+CUST00727,Core Champions,8,4,2696.01,1
+CUST00728,Frustrated Escalators,66,1,396.38,1
+CUST00729,Dormant One-Time Buyers,140,1,1324.83,1
+CUST00730,Completely Detached,232,0,0.0,0
+CUST00731,Dormant One-Time Buyers,136,1,433.67,1
+CUST00732,Frustrated Escalators,6,1,402.61,0
+CUST00733,Dormant One-Time Buyers,66,1,376.53,0
+CUST00734,High-Intent Abandoners,89,2,2020.81,0
+CUST00735,Active Casuals,12,2,1244.28,0
+CUST00736,Loyal at Risk,66,3,1727.68,1
+CUST00737,Active Casuals,24,1,872.88,0
+CUST00738,Frustrated Escalators,78,1,545.24,1
+CUST00739,Active Casuals,24,1,1047.95,0
+CUST00740,Completely Detached,261,0,0.0,1
+CUST00741,Completely Detached,225,0,0.0,0
+CUST00742,Dormant One-Time Buyers,49,1,441.54,1
+CUST00743,Active Casuals,1,1,1124.66,0
+CUST00744,Completely Detached,65,2,1108.58,1
+CUST00745,Active Casuals,1,1,1077.53,0
+CUST00746,Dormant One-Time Buyers,177,1,352.33,1
+CUST00747,Active Casuals,11,1,1123.87,0
+CUST00748,Loyal at Risk,58,3,2603.35,0
+CUST00749,Active Casuals,11,1,872.34,0
+CUST00750,Completely Detached,49,2,962.3,0
+CUST00751,Active Casuals,15,1,657.24,0
+CUST00752,Completely Detached,97,2,1319.55,1
+CUST00753,High-Intent Abandoners,143,1,1093.17,1
+CUST00754,Active Casuals,37,2,3639.05,0
+CUST00755,Completely Detached,200,0,0.0,1
+CUST00756,Dormant One-Time Buyers,113,1,329.74,1
+CUST00757,Active Casuals,8,1,481.24,0
+CUST00758,Loyal at Risk,78,3,1129.62,0
+CUST00759,Active Casuals,38,2,1562.24,1
+CUST00760,Dormant One-Time Buyers,162,1,368.74,1
+CUST00761,Completely Detached,193,0,0.0,1
+CUST00762,Completely Detached,46,2,2784.57,0
+CUST00763,Completely Detached,188,0,0.0,1
+CUST00764,Active Casuals,23,2,1414.13,0
+CUST00765,Completely Detached,98,2,2264.58,1
+CUST00766,Dormant One-Time Buyers,166,1,389.83,1
+CUST00767,Frustrated Escalators,75,1,468.97,1
+CUST00768,Active Casuals,21,2,1483.56,0
+CUST00769,Active Casuals,18,2,971.74,1
+CUST00770,Frustrated Escalators,27,3,2711.16,0
+CUST00771,Frustrated Escalators,90,1,456.76,1
+CUST00772,Completely Detached,190,0,0.0,1
+CUST00773,Dormant One-Time Buyers,71,1,658.94,1
+CUST00774,Dormant One-Time Buyers,101,1,364.21,1
+CUST00775,Active Casuals,23,1,1298.92,0
+CUST00776,Dormant One-Time Buyers,135,1,547.9,1
+CUST00777,Active Casuals,10,1,720.41,0
+CUST00778,Completely Detached,331,0,0.0,1
+CUST00779,Active Casuals,6,1,416.15,0
+CUST00780,Frustrated Escalators,36,4,3232.4,0
+CUST00781,Dormant One-Time Buyers,49,1,442.8,0
+CUST00782,Completely Detached,194,0,0.0,1
+CUST00783,Completely Detached,232,0,0.0,1
+CUST00784,Active Casuals,45,2,1269.12,1
+CUST00785,Core Champions,11,3,1464.91,0
+CUST00786,Dormant One-Time Buyers,150,1,1030.43,1
+CUST00787,Loyal at Risk,48,3,2376.36,0
+CUST00788,Dormant One-Time Buyers,49,1,1408.44,0
+CUST00789,Dormant One-Time Buyers,55,1,753.6,0
+CUST00790,Dormant One-Time Buyers,78,1,458.83,1
+CUST00791,Completely Detached,230,0,0.0,1
+CUST00792,Dormant One-Time Buyers,148,1,1395.21,1
+CUST00793,Dormant One-Time Buyers,113,1,1730.51,1
+CUST00794,Dormant One-Time Buyers,171,1,413.58,1
+CUST00795,Completely Detached,138,2,2258.74,1
+CUST00796,High-Intent Abandoners,151,1,1622.25,1
+CUST00797,Active Casuals,9,1,408.27,0
+CUST00798,High-Intent Abandoners,57,2,1507.09,0
+CUST00799,Completely Detached,56,2,738.93,1
+CUST00800,Core Champions,12,5,5040.63,0
+CUST00801,Frustrated Escalators,76,2,1510.24,1
+CUST00802,Completely Detached,201,0,0.0,1
+CUST00803,Completely Detached,53,2,2106.41,0
+CUST00804,Active Casuals,14,1,969.91,0
+CUST00805,Active Casuals,41,1,780.79,0
+CUST00806,Active Casuals,21,1,976.95,0
+CUST00807,Dormant One-Time Buyers,112,1,594.61,1
+CUST00808,Dormant One-Time Buyers,53,1,444.73,0
+CUST00809,Frustrated Escalators,22,3,1886.26,0
+CUST00810,Completely Detached,217,0,0.0,0
+CUST00811,Completely Detached,184,0,0.0,1
+CUST00812,Completely Detached,189,0,0.0,1
+CUST00813,Core Champions,5,4,3695.8,0
+CUST00814,High-Intent Abandoners,88,2,3500.93,0
+CUST00815,Completely Detached,137,2,2569.54,0
+CUST00816,Completely Detached,59,2,2688.92,0
+CUST00817,Core Champions,9,7,6352.75,0
+CUST00818,Dormant One-Time Buyers,147,1,988.84,1
+CUST00819,Core Champions,28,4,2164.49,0
+CUST00820,Completely Detached,189,0,0.0,1
+CUST00821,Dormant One-Time Buyers,94,1,409.56,0
+CUST00822,Loyal at Risk,76,3,1713.47,0
+CUST00823,Completely Detached,146,2,546.33,1
+CUST00824,Active Casuals,4,1,446.93,0
+CUST00825,Dormant One-Time Buyers,97,1,410.77,1
+CUST00826,High-Intent Abandoners,158,2,2063.86,1
+CUST00827,Dormant One-Time Buyers,57,1,1699.04,0
+CUST00828,Dormant One-Time Buyers,90,1,355.91,1
+CUST00829,Loyal at Risk,62,4,3162.52,0
+CUST00830,Active Casuals,19,2,1150.55,0
+CUST00831,Frustrated Escalators,6,2,994.83,0
+CUST00832,Active Casuals,0,1,716.8,0
+CUST00833,Dormant One-Time Buyers,67,1,1142.84,1
+CUST00834,Active Casuals,2,1,971.01,0
+CUST00835,Loyal at Risk,157,3,1837.3,1
+CUST00836,Active Casuals,9,2,1640.21,0
+CUST00837,Active Casuals,15,2,1476.76,0
+CUST00838,Active Casuals,9,1,402.67,1
+CUST00839,Completely Detached,162,2,860.28,1
+CUST00840,Loyal at Risk,58,3,3328.28,0
+CUST00841,Loyal at Risk,99,6,5236.09,0
+CUST00842,Completely Detached,71,2,1823.97,0
+CUST00843,Active Casuals,45,1,803.69,1
+CUST00844,Active Casuals,19,1,410.24,0
+CUST00845,Dormant One-Time Buyers,96,1,777.67,1
+CUST00846,Core Champions,41,3,1899.26,0
+CUST00847,Active Casuals,4,1,1420.5,0
+CUST00848,Active Casuals,4,1,547.18,0
+CUST00849,Core Champions,6,4,2776.86,0
+CUST00850,Active Casuals,7,2,2278.03,1
+CUST00851,Active Casuals,0,1,822.7,0
+CUST00852,Completely Detached,66,2,935.26,0
+CUST00853,Frustrated Escalators,61,1,318.94,1
+CUST00854,Completely Detached,279,0,0.0,1
+CUST00855,Completely Detached,292,0,0.0,1
+CUST00856,Dormant One-Time Buyers,135,1,2235.84,0
+CUST00857,Frustrated Escalators,67,2,1852.15,0
+CUST00858,Completely Detached,90,2,1268.61,1
+CUST00859,Dormant One-Time Buyers,169,1,769.89,1
+CUST00860,Dormant One-Time Buyers,79,1,1472.26,0
+CUST00861,Dormant One-Time Buyers,170,1,798.67,1
+CUST00862,Completely Detached,453,0,0.0,1
+CUST00863,Active Casuals,25,2,1710.22,0
+CUST00864,Dormant One-Time Buyers,138,1,316.53,1
+CUST00865,Frustrated Escalators,50,2,1503.11,0
+CUST00866,Active Casuals,26,1,1280.71,1
+CUST00867,Active Casuals,15,1,424.64,1
+CUST00868,Active Casuals,20,1,832.57,0
+CUST00869,Loyal at Risk,93,3,1700.01,1
+CUST00870,Loyal at Risk,86,3,2224.05,0
+CUST00871,Loyal at Risk,122,3,1703.85,1
+CUST00872,High-Intent Abandoners,125,1,799.03,1
+CUST00873,Active Casuals,3,2,1994.21,0
+CUST00874,Active Casuals,21,1,511.56,1
+CUST00875,Active Casuals,30,1,363.1,0
+CUST00876,Frustrated Escalators,36,2,938.71,1
+CUST00877,Completely Detached,63,2,831.49,1
+CUST00878,High-Intent Abandoners,134,2,2578.68,0
+CUST00879,Completely Detached,155,2,2576.47,1
+CUST00880,Core Champions,16,3,1801.75,0
+CUST00881,Active Casuals,4,1,1185.63,0
+CUST00882,Completely Detached,85,2,894.79,1
+CUST00883,Completely Detached,126,2,4600.78,0
+CUST00884,Completely Detached,271,0,0.0,1
+CUST00885,Active Casuals,31,2,1199.0,1
+CUST00886,Active Casuals,1,1,304.87,0
+CUST00887,Active Casuals,9,1,1399.24,0
+CUST00888,Dormant One-Time Buyers,108,1,1200.57,1
+CUST00889,Active Casuals,44,2,1597.41,1
+CUST00890,Frustrated Escalators,24,1,631.59,0
+CUST00891,Active Casuals,13,2,1207.62,0
+CUST00892,Active Casuals,9,1,360.98,0
+CUST00893,Dormant One-Time Buyers,99,1,563.11,1
+CUST00894,Frustrated Escalators,25,2,1903.85,1
+CUST00895,Frustrated Escalators,54,1,168.81,1
+CUST00896,Core Champions,10,5,2728.69,0
+CUST00897,Active Casuals,13,1,584.95,0
+CUST00898,Completely Detached,339,0,0.0,1
+CUST00899,Completely Detached,187,0,0.0,1
+CUST00900,Frustrated Escalators,58,2,1242.65,1
+CUST00901,Frustrated Escalators,35,3,1694.62,0
+CUST00902,Active Casuals,6,1,1318.64,0
+CUST00903,Active Casuals,42,1,632.18,1
+CUST00904,Core Champions,41,4,3412.27,0
+CUST00905,Active Casuals,30,2,1971.87,0
+CUST00906,Active Casuals,38,2,1449.41,1
+CUST00907,Completely Detached,220,0,0.0,1
+CUST00908,Frustrated Escalators,27,2,2799.02,0
+CUST00909,Completely Detached,185,0,0.0,1
+CUST00910,Dormant One-Time Buyers,127,1,1239.32,1
+CUST00911,Core Champions,30,4,2586.44,0
+CUST00912,Dormant One-Time Buyers,138,1,1252.31,1
+CUST00913,Completely Detached,183,0,0.0,1
+CUST00914,Active Casuals,36,2,1175.85,0
+CUST00915,Dormant One-Time Buyers,113,1,600.29,1
+CUST00916,Active Casuals,20,2,1344.17,0
+CUST00917,Completely Detached,286,0,0.0,1
+CUST00918,Completely Detached,236,0,0.0,1
+CUST00919,Frustrated Escalators,10,2,1976.34,0
+CUST00920,Dormant One-Time Buyers,66,1,761.95,1
+CUST00921,Completely Detached,195,0,0.0,1
+CUST00922,Active Casuals,11,1,1131.6,0
+CUST00923,Frustrated Escalators,57,2,1201.76,1
+CUST00924,Active Casuals,44,1,1642.68,0
+CUST00925,Active Casuals,44,1,464.59,0
+CUST00926,Core Champions,1,3,1704.96,0
+CUST00927,Completely Detached,343,0,0.0,1
+CUST00928,Completely Detached,229,0,0.0,1
+CUST00929,Active Casuals,43,1,325.51,0
+CUST00930,Loyal at Risk,59,4,2336.49,0
+CUST00931,Active Casuals,30,1,1030.44,0
+CUST00932,Dormant One-Time Buyers,83,1,688.68,1
+CUST00933,Completely Detached,205,0,0.0,1
+CUST00934,Active Casuals,44,1,664.65,1
+CUST00935,Core Champions,28,5,3594.4,0
+CUST00936,Active Casuals,35,1,1697.0,0
+CUST00937,Completely Detached,126,2,1039.65,1
+CUST00938,Frustrated Escalators,26,1,1882.4,1
+CUST00939,Active Casuals,9,1,560.91,0
+CUST00940,Completely Detached,236,0,0.0,0
+CUST00941,Completely Detached,183,0,0.0,1
+CUST00942,Frustrated Escalators,7,1,407.18,1
+CUST00943,Completely Detached,346,0,0.0,1
+CUST00944,Dormant One-Time Buyers,74,1,630.93,1
+CUST00945,Active Casuals,4,1,1143.18,0
+CUST00946,Dormant One-Time Buyers,173,1,542.29,1
+CUST00947,Core Champions,41,3,1553.36,0
+CUST00948,Dormant One-Time Buyers,79,1,923.64,1
+CUST00949,Dormant One-Time Buyers,130,1,610.5,1
+CUST00950,Completely Detached,209,0,0.0,1
+CUST00951,Dormant One-Time Buyers,62,1,602.19,0
+CUST00952,Core Champions,42,4,3262.96,0
+CUST00953,Core Champions,9,3,1925.94,0
+CUST00954,Active Casuals,25,2,769.86,0
+CUST00955,Completely Detached,63,2,748.92,1
+CUST00956,Active Casuals,31,2,2241.69,0
+CUST00957,Active Casuals,37,2,1174.32,0
+CUST00958,Completely Detached,160,2,1033.42,1
+CUST00959,Completely Detached,63,2,644.14,1
+CUST00960,Dormant One-Time Buyers,146,1,1599.13,1
+CUST00961,Completely Detached,151,2,1378.71,0
+CUST00962,Frustrated Escalators,22,1,349.41,1
+CUST00963,Dormant One-Time Buyers,103,1,641.2,1
+CUST00964,Completely Detached,219,0,0.0,1
+CUST00965,Frustrated Escalators,8,2,507.14,0
+CUST00966,Frustrated Escalators,40,1,2196.79,0
+CUST00967,Completely Detached,218,0,0.0,1
+CUST00968,Dormant One-Time Buyers,98,1,551.82,1
+CUST00969,Active Casuals,31,2,1233.07,0
+CUST00970,Completely Detached,188,0,0.0,1
+CUST00971,Loyal at Risk,62,4,2566.58,0
+CUST00972,Dormant One-Time Buyers,64,1,1679.36,0
+CUST00973,Active Casuals,22,2,908.68,0
+CUST00974,Loyal at Risk,79,3,3016.38,0
+CUST00975,Dormant One-Time Buyers,50,1,538.78,0
+CUST00976,Active Casuals,5,1,565.07,0
+CUST00977,Active Casuals,5,2,1375.45,0
+CUST00978,Completely Detached,307,0,0.0,1
+CUST00979,Dormant One-Time Buyers,103,1,699.31,1
+CUST00980,Dormant One-Time Buyers,81,1,492.33,1
+CUST00981,High-Intent Abandoners,103,2,1804.73,0
+CUST00982,Loyal at Risk,90,4,1862.89,0
+CUST00983,Completely Detached,256,0,0.0,1
+CUST00984,Active Casuals,44,2,1055.25,0
+CUST00985,Frustrated Escalators,85,1,734.6,1
+CUST00986,Completely Detached,62,2,1068.02,0
+CUST00987,Frustrated Escalators,7,1,1720.99,0
+CUST00988,Core Champions,3,5,3639.98,0
+CUST00989,Completely Detached,158,2,934.14,1
+CUST00990,Loyal at Risk,167,3,3332.24,0
+CUST00991,Core Champions,41,3,3874.42,0
+CUST00992,Completely Detached,272,0,0.0,1
+CUST00993,Dormant One-Time Buyers,164,1,1246.69,1
+CUST00994,High-Intent Abandoners,52,2,2173.23,0
+CUST00995,Dormant One-Time Buyers,159,1,538.57,1
+CUST00996,Core Champions,8,5,2250.83,0
+CUST00997,Dormant One-Time Buyers,180,1,325.85,1
+CUST00998,Loyal at Risk,63,3,3005.34,0
+CUST00999,Dormant One-Time Buyers,148,1,1000.1,1
+CUST01000,Completely Detached,52,2,746.93,0
+CUST01001,Completely Detached,313,0,0.0,1
+CUST01002,Completely Detached,71,2,1215.2,0
+CUST01003,High-Intent Abandoners,138,1,944.62,1
+CUST01004,Completely Detached,215,0,0.0,1
+CUST01005,Dormant One-Time Buyers,144,1,1329.67,1
+CUST01006,Active Casuals,4,1,404.58,0
+CUST01007,Completely Detached,86,2,1237.64,0
+CUST01008,Completely Detached,269,0,0.0,1
+CUST01009,Active Casuals,41,1,334.39,0
+CUST01010,Active Casuals,22,1,531.29,0
+CUST01011,Completely Detached,365,0,0.0,1
+CUST01012,Frustrated Escalators,30,2,1273.46,0
+CUST01013,Completely Detached,307,0,0.0,1
+CUST01014,Dormant One-Time Buyers,137,1,669.36,1
+CUST01015,Active Casuals,39,1,522.47,0
+CUST01016,Active Casuals,0,2,879.15,0
+CUST01017,Completely Detached,133,2,1167.28,0
+CUST01018,Active Casuals,4,1,403.76,0
+CUST01019,Completely Detached,290,0,0.0,1
+CUST01020,Dormant One-Time Buyers,131,1,236.73,1
+CUST01021,Active Casuals,15,2,1013.42,0
+CUST01022,Completely Detached,252,0,0.0,1
+CUST01023,Completely Detached,204,0,0.0,1
+CUST01024,Active Casuals,20,1,370.39,0
+CUST01025,Active Casuals,29,2,2765.56,0
+CUST01026,Dormant One-Time Buyers,65,1,220.88,1
+CUST01027,Frustrated Escalators,58,4,4029.95,0
+CUST01028,Dormant One-Time Buyers,173,1,2809.6,1
+CUST01029,Dormant One-Time Buyers,110,1,302.44,0
+CUST01030,Core Champions,32,5,5590.34,0
+CUST01031,Dormant One-Time Buyers,174,1,439.44,1
+CUST01032,Active Casuals,11,1,624.38,0
+CUST01033,Frustrated Escalators,14,6,3749.69,0
+CUST01034,Dormant One-Time Buyers,100,1,777.18,0
+CUST01035,Core Champions,5,4,1334.0,0
+CUST01036,Loyal at Risk,141,3,3112.55,1
+CUST01037,Active Casuals,8,1,681.83,0
+CUST01038,Frustrated Escalators,52,3,1370.19,1
+CUST01039,Dormant One-Time Buyers,129,1,544.8,0
+CUST01040,Dormant One-Time Buyers,130,1,594.23,1
+CUST01041,Dormant One-Time Buyers,164,1,149.0,0
+CUST01042,Active Casuals,0,1,610.96,0
+CUST01043,Dormant One-Time Buyers,74,1,464.25,1
+CUST01044,Dormant One-Time Buyers,84,1,2141.49,0
+CUST01045,Dormant One-Time Buyers,143,1,478.91,0
+CUST01046,Dormant One-Time Buyers,105,1,1032.89,1
+CUST01047,Dormant One-Time Buyers,149,1,389.07,1
+CUST01048,High-Intent Abandoners,128,1,616.59,1
+CUST01049,Dormant One-Time Buyers,144,1,345.2,1
+CUST01050,Active Casuals,5,2,1629.56,0
+CUST01051,Dormant One-Time Buyers,103,1,632.45,1
+CUST01052,High-Intent Abandoners,173,1,763.75,1
+CUST01053,Dormant One-Time Buyers,146,1,2124.84,1
+CUST01054,Dormant One-Time Buyers,176,1,523.99,1
+CUST01055,Completely Detached,206,0,0.0,1
+CUST01056,Loyal at Risk,64,3,2638.62,0
+CUST01057,Active Casuals,2,1,916.36,0
+CUST01058,Dormant One-Time Buyers,110,1,358.99,1
+CUST01059,Dormant One-Time Buyers,146,1,601.72,1
+CUST01060,Completely Detached,52,2,1762.54,0
+CUST01061,Active Casuals,2,1,375.42,0
+CUST01062,Completely Detached,294,0,0.0,1
+CUST01063,Active Casuals,20,1,259.22,0
+CUST01064,Active Casuals,6,2,898.36,0
+CUST01065,Active Casuals,3,1,621.74,0
+CUST01066,Active Casuals,11,1,816.92,0
+CUST01067,Active Casuals,25,1,380.56,0
+CUST01068,Completely Detached,130,2,1631.92,1
+CUST01069,Dormant One-Time Buyers,55,1,1446.51,0
+CUST01070,Active Casuals,11,1,353.84,0
+CUST01071,Active Casuals,14,1,690.61,0
+CUST01072,Completely Detached,183,0,0.0,1
+CUST01073,Dormant One-Time Buyers,80,1,2726.65,1
+CUST01074,High-Intent Abandoners,114,2,1253.47,1
+CUST01075,Frustrated Escalators,26,2,1464.29,1
+CUST01076,Completely Detached,83,2,1016.25,0
+CUST01077,Dormant One-Time Buyers,68,1,1080.77,1
+CUST01078,Dormant One-Time Buyers,156,1,415.88,1
+CUST01079,Dormant One-Time Buyers,177,1,1832.92,1
+CUST01080,Dormant One-Time Buyers,117,1,410.76,1
+CUST01081,Active Casuals,19,2,1142.41,0
+CUST01082,Active Casuals,35,1,1181.66,1
+CUST01083,Completely Detached,236,0,0.0,1
+CUST01084,Loyal at Risk,76,3,1482.72,0
+CUST01085,Completely Detached,358,0,0.0,1
+CUST01086,Completely Detached,71,2,1458.11,0
+CUST01087,Frustrated Escalators,2,1,839.43,1
+CUST01088,Active Casuals,0,1,361.44,0
+CUST01089,Active Casuals,25,1,337.51,1
+CUST01090,Completely Detached,144,2,1200.77,1
+CUST01091,Frustrated Escalators,87,1,505.4,1
+CUST01092,Completely Detached,196,0,0.0,1
+CUST01093,Completely Detached,285,0,0.0,0
+CUST01094,Loyal at Risk,72,3,1690.19,0
+CUST01095,Active Casuals,41,1,455.86,0
+CUST01096,Core Champions,3,6,4814.21,0
+CUST01097,Completely Detached,233,0,0.0,1
+CUST01098,Completely Detached,198,0,0.0,1
+CUST01099,Core Champions,14,4,3261.15,0
+CUST01100,Active Casuals,24,1,491.36,0
+CUST01101,Active Casuals,10,1,732.91,1
+CUST01102,Dormant One-Time Buyers,79,1,1201.95,0
+CUST01103,Frustrated Escalators,76,2,899.6,1
+CUST01104,Dormant One-Time Buyers,99,1,515.98,0
+CUST01105,Loyal at Risk,84,3,1353.63,1
+CUST01106,High-Intent Abandoners,81,1,1006.69,0
+CUST01107,Completely Detached,91,2,980.07,1
+CUST01108,Active Casuals,40,2,1775.94,0
+CUST01109,Active Casuals,25,1,304.94,0
+CUST01110,Completely Detached,260,0,0.0,1
+CUST01111,Completely Detached,95,2,876.58,1
+CUST01112,Completely Detached,57,2,1951.21,0
+CUST01113,High-Intent Abandoners,107,2,645.85,0
+CUST01114,Dormant One-Time Buyers,147,1,831.94,1
+CUST01115,Frustrated Escalators,17,6,4036.99,0
+CUST01116,Frustrated Escalators,54,1,2054.97,0
+CUST01117,Core Champions,42,4,2817.56,0
+CUST01118,Dormant One-Time Buyers,170,1,618.9,0
+CUST01119,Dormant One-Time Buyers,124,1,654.67,1
+CUST01120,Dormant One-Time Buyers,61,1,1184.85,0
+CUST01121,Dormant One-Time Buyers,88,1,149.0,0
+CUST01122,Active Casuals,6,1,1209.05,0
+CUST01123,Completely Detached,182,0,0.0,1
+CUST01124,Loyal at Risk,172,3,1635.22,1
+CUST01125,Completely Detached,245,0,0.0,1
+CUST01126,Active Casuals,16,2,2073.54,0
+CUST01127,Completely Detached,130,2,774.69,1
+CUST01128,Completely Detached,182,0,0.0,1
+CUST01129,Dormant One-Time Buyers,157,1,675.97,1
+CUST01130,Completely Detached,99,2,1316.25,1
+CUST01131,Frustrated Escalators,22,1,590.57,0
+CUST01132,Active Casuals,4,2,2542.97,0
+CUST01133,Active Casuals,36,2,779.15,1
+CUST01134,Completely Detached,78,2,3034.1,0
+CUST01135,Completely Detached,93,2,2933.65,1
+CUST01136,Loyal at Risk,97,3,2094.46,0
+CUST01137,Dormant One-Time Buyers,115,1,468.15,1
+CUST01138,Completely Detached,134,2,1225.17,1
+CUST01139,Active Casuals,21,1,2270.63,0
+CUST01140,Core Champions,22,3,1680.0,0
+CUST01141,Dormant One-Time Buyers,115,1,691.6,1
+CUST01142,Active Casuals,40,2,1015.42,0
+CUST01143,Active Casuals,0,1,438.47,0
+CUST01144,Core Champions,38,3,3548.18,0
+CUST01145,Completely Detached,183,0,0.0,1
+CUST01146,Active Casuals,23,2,1903.53,0
+CUST01147,Core Champions,1,3,1074.03,0
+CUST01148,Loyal at Risk,128,7,5448.0,1
+CUST01149,Completely Detached,72,2,1019.31,0
+CUST01150,Dormant One-Time Buyers,167,1,499.51,1
+CUST01151,Dormant One-Time Buyers,105,1,716.41,1
+CUST01152,Frustrated Escalators,1,6,5679.21,0
+CUST01153,Frustrated Escalators,33,1,714.43,1
+CUST01154,Completely Detached,55,2,1966.93,0
+CUST01155,Frustrated Escalators,1,2,1251.41,0
+CUST01156,Active Casuals,7,2,807.15,0
+CUST01157,Active Casuals,0,1,738.92,0
+CUST01158,Core Champions,42,3,3891.19,0
+CUST01159,Completely Detached,68,2,1438.23,0
+CUST01160,Dormant One-Time Buyers,166,1,943.21,1
+CUST01161,Completely Detached,154,2,1442.53,1
+CUST01162,Dormant One-Time Buyers,175,1,377.52,0
+CUST01163,Completely Detached,375,0,0.0,1
+CUST01164,Active Casuals,37,1,965.68,1
+CUST01165,Dormant One-Time Buyers,155,1,380.89,1
+CUST01166,Frustrated Escalators,41,2,1845.94,1
+CUST01167,Core Champions,23,4,3206.29,0
+CUST01168,Active Casuals,14,1,510.5,0
+CUST01169,Frustrated Escalators,54,1,1183.74,0
+CUST01170,Dormant One-Time Buyers,139,1,294.87,1
+CUST01171,Dormant One-Time Buyers,132,1,744.73,0
+CUST01172,Core Champions,27,3,3081.49,0
+CUST01173,Completely Detached,78,2,969.44,0
+CUST01174,Dormant One-Time Buyers,89,1,398.68,1
+CUST01175,Loyal at Risk,48,3,2166.05,0
+CUST01176,Completely Detached,215,0,0.0,1
+CUST01177,Loyal at Risk,56,3,2144.58,0
+CUST01178,Loyal at Risk,67,3,1298.14,1
+CUST01179,Dormant One-Time Buyers,108,1,536.83,1
+CUST01180,Frustrated Escalators,23,2,2328.54,0
+CUST01181,Dormant One-Time Buyers,137,1,296.32,1
+CUST01182,High-Intent Abandoners,108,1,520.96,0
+CUST01183,Active Casuals,6,1,568.08,0
+CUST01184,Core Champions,30,3,1606.64,0
+CUST01185,Active Casuals,23,2,1286.63,0
+CUST01186,Completely Detached,153,2,2183.8,1
+CUST01187,Core Champions,26,3,1729.96,0
+CUST01188,Completely Detached,92,2,688.52,1
+CUST01189,Completely Detached,161,2,2721.23,1
+CUST01190,Core Champions,27,3,1339.05,0
+CUST01191,Dormant One-Time Buyers,52,1,510.71,1
+CUST01192,Core Champions,24,3,1408.4,0
+CUST01193,Completely Detached,457,0,0.0,1
+CUST01194,Completely Detached,85,2,1089.0,1
+CUST01195,Dormant One-Time Buyers,94,1,542.27,1
+CUST01196,Completely Detached,111,2,2239.79,1
+CUST01197,Completely Detached,77,2,406.22,1
+CUST01198,Active Casuals,31,1,592.73,0
+CUST01199,Completely Detached,359,0,0.0,1
+CUST01200,Dormant One-Time Buyers,58,1,524.27,0
+CUST01201,High-Intent Abandoners,158,1,842.85,1
+CUST01202,Dormant One-Time Buyers,132,1,650.67,1
+CUST01203,Dormant One-Time Buyers,60,1,149.0,0
+CUST01204,Dormant One-Time Buyers,81,1,493.88,0
+CUST01205,Completely Detached,262,0,0.0,1
+CUST01206,Dormant One-Time Buyers,73,1,819.46,1
+CUST01207,Dormant One-Time Buyers,110,1,350.93,1
+CUST01208,Completely Detached,95,2,834.32,0
+CUST01209,Active Casuals,14,2,674.55,0
+CUST01210,Completely Detached,266,0,0.0,1
+CUST01211,Frustrated Escalators,5,3,2452.85,0
+CUST01212,Active Casuals,20,2,2285.58,0
+CUST01213,Dormant One-Time Buyers,163,1,492.41,1
+CUST01214,Dormant One-Time Buyers,124,1,1069.42,1
+CUST01215,Completely Detached,80,2,1232.11,0
+CUST01216,Dormant One-Time Buyers,107,1,1022.33,1
+CUST01217,Dormant One-Time Buyers,163,1,630.07,1
+CUST01218,Active Casuals,0,1,738.52,0
+CUST01219,Frustrated Escalators,86,2,832.04,0
+CUST01220,Dormant One-Time Buyers,98,1,1095.74,1
+CUST01221,Active Casuals,13,1,405.2,0
+CUST01222,Active Casuals,18,1,1199.39,0
+CUST01223,Loyal at Risk,118,3,1444.4,1
+CUST01224,Active Casuals,33,1,1005.1,1
+CUST01225,Frustrated Escalators,97,1,620.28,1
+CUST01226,Core Champions,37,3,1546.94,1
+CUST01227,Frustrated Escalators,43,3,1385.66,1
+CUST01228,Completely Detached,212,0,0.0,1
+CUST01229,Dormant One-Time Buyers,147,1,484.49,1
+CUST01230,Dormant One-Time Buyers,112,1,370.67,1
+CUST01231,Completely Detached,226,0,0.0,0
+CUST01232,Completely Detached,183,0,0.0,1
+CUST01233,Dormant One-Time Buyers,64,1,551.18,0
+CUST01234,Completely Detached,115,2,1809.4,1
+CUST01235,Dormant One-Time Buyers,161,1,522.53,1
+CUST01236,Core Champions,6,3,971.97,0
+CUST01237,Completely Detached,103,2,1243.5,1
+CUST01238,Loyal at Risk,68,3,3438.43,0
+CUST01239,Completely Detached,193,0,0.0,0
+CUST01240,Active Casuals,19,1,434.11,1
+CUST01241,Active Casuals,38,1,185.08,0
+CUST01242,Core Champions,29,5,6982.41,0
+CUST01243,Loyal at Risk,74,3,1470.48,1
+CUST01244,Frustrated Escalators,34,2,2233.4,0
+CUST01245,Completely Detached,255,0,0.0,1
+CUST01246,Completely Detached,262,0,0.0,0
+CUST01247,Frustrated Escalators,3,1,1439.66,0
+CUST01248,Dormant One-Time Buyers,103,1,1386.38,0
+CUST01249,Loyal at Risk,57,4,2733.47,0
+CUST01250,Dormant One-Time Buyers,175,1,612.27,0
+CUST01251,Dormant One-Time Buyers,52,1,420.63,1
+CUST01252,Active Casuals,38,2,2038.93,1
+CUST01253,High-Intent Abandoners,99,2,2035.62,1
+CUST01254,Completely Detached,76,2,2465.71,0
+CUST01255,Dormant One-Time Buyers,78,1,2060.75,0
+CUST01256,Completely Detached,286,0,0.0,1
+CUST01257,Frustrated Escalators,27,2,765.27,1
+CUST01258,Completely Detached,250,0,0.0,1
+CUST01259,Dormant One-Time Buyers,94,1,694.35,1
+CUST01260,Active Casuals,9,1,913.67,0
+CUST01261,Active Casuals,18,1,345.05,0
+CUST01262,Active Casuals,25,1,195.09,1
+CUST01263,Core Champions,32,4,2970.8,0
+CUST01264,Dormant One-Time Buyers,51,1,2114.74,1
+CUST01265,Active Casuals,15,2,1398.17,0
+CUST01266,Loyal at Risk,51,3,2447.06,0
+CUST01267,Completely Detached,58,2,769.57,0
+CUST01268,Active Casuals,19,1,471.22,1
+CUST01269,Dormant One-Time Buyers,57,1,534.09,0
+CUST01270,Frustrated Escalators,57,1,309.87,0
+CUST01271,Active Casuals,12,1,529.98,0
+CUST01272,Active Casuals,44,1,1860.0,0
+CUST01273,Dormant One-Time Buyers,149,1,1219.74,1
+CUST01274,Active Casuals,25,2,802.94,0
+CUST01275,Core Champions,34,3,2647.93,0
+CUST01276,Dormant One-Time Buyers,120,1,412.12,0
+CUST01277,Dormant One-Time Buyers,99,1,732.91,1
+CUST01278,Completely Detached,65,2,791.53,0
+CUST01279,Dormant One-Time Buyers,101,1,1494.42,1
+CUST01280,Core Champions,35,4,3888.23,0
+CUST01281,Completely Detached,215,0,0.0,1
+CUST01282,Dormant One-Time Buyers,78,1,499.65,1
+CUST01283,Core Champions,40,8,5650.74,1
+CUST01284,Completely Detached,192,0,0.0,1
+CUST01285,Completely Detached,124,2,938.91,1
+CUST01286,Completely Detached,226,0,0.0,0
+CUST01287,Completely Detached,89,2,1153.33,0
+CUST01288,Dormant One-Time Buyers,132,1,486.14,1
+CUST01289,Active Casuals,3,1,742.76,0
+CUST01290,Completely Detached,53,2,1164.42,0
+CUST01291,Completely Detached,193,0,0.0,0
+CUST01292,Active Casuals,41,2,2412.52,0
+CUST01293,Active Casuals,15,2,866.63,0
+CUST01294,Active Casuals,3,1,750.26,0
+CUST01295,Loyal at Risk,121,3,1979.11,1
+CUST01296,Active Casuals,16,1,416.31,0
+CUST01297,Frustrated Escalators,2,4,1798.57,0
+CUST01298,Completely Detached,329,0,0.0,1
+CUST01299,Dormant One-Time Buyers,171,1,840.54,1
+CUST01300,Loyal at Risk,46,4,1939.2,0
+CUST01301,Completely Detached,85,2,884.57,1
+CUST01302,Core Champions,1,5,3420.38,0
+CUST01303,Active Casuals,20,1,844.74,1
+CUST01304,Active Casuals,27,2,1145.58,0
+CUST01305,Dormant One-Time Buyers,50,1,311.4,1
+CUST01306,Completely Detached,54,2,3337.79,0
+CUST01307,Completely Detached,234,0,0.0,1
+CUST01308,Dormant One-Time Buyers,119,1,380.96,1
+CUST01309,Loyal at Risk,73,3,1704.79,0
+CUST01310,Completely Detached,139,2,1213.35,0
+CUST01311,Active Casuals,43,2,1069.71,0
+CUST01312,Active Casuals,14,2,1611.51,0
+CUST01313,Active Casuals,4,2,1457.68,0
+CUST01314,Active Casuals,1,2,1066.73,0
+CUST01315,Completely Detached,222,0,0.0,1
+CUST01316,High-Intent Abandoners,120,1,407.44,1
+CUST01317,Completely Detached,256,0,0.0,1
+CUST01318,Dormant One-Time Buyers,130,1,396.5,1
+CUST01319,High-Intent Abandoners,111,1,336.29,0
+CUST01320,Dormant One-Time Buyers,150,1,500.0,1
+CUST01321,Loyal at Risk,99,5,1878.1,0
+CUST01322,Dormant One-Time Buyers,96,1,564.8,1
+CUST01323,Completely Detached,276,0,0.0,1
+CUST01324,Completely Detached,227,0,0.0,1
+CUST01325,Completely Detached,186,0,0.0,0
+CUST01326,Dormant One-Time Buyers,131,1,1411.39,1
+CUST01327,Loyal at Risk,83,3,3429.24,0
+CUST01328,Completely Detached,54,2,2001.3,0
+CUST01329,Loyal at Risk,61,3,1252.03,0
+CUST01330,Core Champions,3,3,2794.39,0
+CUST01331,Core Champions,14,3,1877.49,0
+CUST01332,Core Champions,17,4,3364.3,0
+CUST01333,Dormant One-Time Buyers,47,1,420.65,1
+CUST01334,Dormant One-Time Buyers,160,1,976.5,1
+CUST01335,Frustrated Escalators,75,2,2371.6,0
+CUST01336,Active Casuals,1,2,910.67,1
+CUST01337,High-Intent Abandoners,49,1,793.95,0
+CUST01338,Frustrated Escalators,7,1,232.88,1
+CUST01339,Dormant One-Time Buyers,162,1,450.33,1
+CUST01340,Dormant One-Time Buyers,76,1,624.33,1
+CUST01341,Active Casuals,38,1,395.13,1
+CUST01342,Completely Detached,84,2,1049.9,1
+CUST01343,Core Champions,4,3,1079.78,0
+CUST01344,Completely Detached,395,0,0.0,1
+CUST01345,Active Casuals,38,1,2465.11,0
+CUST01346,Core Champions,38,3,2127.53,0
+CUST01347,Dormant One-Time Buyers,128,1,316.63,1
+CUST01348,Dormant One-Time Buyers,140,1,659.62,1
+CUST01349,Completely Detached,83,2,2446.67,0
+CUST01350,Completely Detached,190,0,0.0,1
+CUST01351,Active Casuals,30,1,542.87,1
+CUST01352,Completely Detached,123,2,900.07,1
+CUST01353,Dormant One-Time Buyers,73,1,597.26,0
+CUST01354,Active Casuals,2,2,1041.99,0
+CUST01355,Dormant One-Time Buyers,88,1,547.04,0
+CUST01356,Active Casuals,42,1,287.51,1
+CUST01357,Dormant One-Time Buyers,126,1,230.99,1
+CUST01358,Active Casuals,18,1,862.52,0
+CUST01359,Completely Detached,106,2,1016.94,1
+CUST01360,Dormant One-Time Buyers,160,1,306.65,1
+CUST01361,Active Casuals,5,1,805.77,0
+CUST01362,High-Intent Abandoners,80,1,378.18,1
+CUST01363,High-Intent Abandoners,83,1,454.39,0
+CUST01364,Dormant One-Time Buyers,148,1,1261.0,1
+CUST01365,Completely Detached,247,0,0.0,1
+CUST01366,Dormant One-Time Buyers,98,1,149.0,1
+CUST01367,Frustrated Escalators,56,1,363.62,1
+CUST01368,High-Intent Abandoners,308,0,0.0,1
+CUST01369,Active Casuals,24,1,477.43,0
+CUST01370,Completely Detached,161,2,1246.04,0
+CUST01371,Active Casuals,8,2,2334.49,0
+CUST01372,Dormant One-Time Buyers,71,1,366.8,1
+CUST01373,Active Casuals,45,1,291.54,1
+CUST01374,Dormant One-Time Buyers,88,1,282.0,1
+CUST01375,Completely Detached,64,2,1131.64,0
+CUST01376,Active Casuals,34,1,541.57,0
+CUST01377,Active Casuals,9,1,387.27,0
+CUST01378,Dormant One-Time Buyers,117,1,348.74,1
+CUST01379,Completely Detached,186,0,0.0,1
+CUST01380,Active Casuals,44,2,729.75,0
+CUST01381,Core Champions,2,6,4149.83,0
+CUST01382,Frustrated Escalators,4,2,987.37,1
+CUST01383,Core Champions,13,3,1697.28,0
+CUST01384,Completely Detached,145,2,3420.26,1
+CUST01385,Frustrated Escalators,0,3,1753.84,0
+CUST01386,Frustrated Escalators,14,4,5346.15,0
+CUST01387,Dormant One-Time Buyers,128,1,785.68,1
+CUST01388,Dormant One-Time Buyers,70,1,2996.98,1
+CUST01389,Completely Detached,70,2,1396.82,0
+CUST01390,Active Casuals,9,2,1232.27,0
+CUST01391,Dormant One-Time Buyers,94,1,972.01,0
+CUST01392,Active Casuals,16,1,1415.53,0
+CUST01393,Dormant One-Time Buyers,85,1,493.02,1
+CUST01394,Active Casuals,16,2,1313.81,0
+CUST01395,Core Champions,32,4,3708.11,0
+CUST01396,Dormant One-Time Buyers,127,1,826.44,1
+CUST01397,Core Champions,4,4,4264.14,0
+CUST01398,Dormant One-Time Buyers,57,1,1672.19,1
+CUST01399,Frustrated Escalators,19,4,2045.41,0
+CUST01400,Dormant One-Time Buyers,134,1,328.61,1
+CUST01401,Completely Detached,75,2,1991.48,0
+CUST01402,Completely Detached,254,0,0.0,1
+CUST01403,Completely Detached,329,0,0.0,1
+CUST01404,High-Intent Abandoners,202,0,0.0,1
+CUST01405,Dormant One-Time Buyers,140,1,1013.03,0
+CUST01406,Completely Detached,222,0,0.0,1
+CUST01407,Dormant One-Time Buyers,139,1,709.73,1
+CUST01408,Completely Detached,307,0,0.0,1
+CUST01409,Core Champions,26,3,1087.52,0
+CUST01410,Completely Detached,146,2,670.94,0
+CUST01411,Completely Detached,183,0,0.0,0
+CUST01412,High-Intent Abandoners,91,1,348.68,1
+CUST01413,Completely Detached,234,0,0.0,1
+CUST01414,Active Casuals,30,1,453.66,0
+CUST01415,Active Casuals,9,1,509.5,0
+CUST01416,Frustrated Escalators,50,3,2785.86,0
+CUST01417,Dormant One-Time Buyers,149,1,461.24,1
+CUST01418,Dormant One-Time Buyers,176,1,785.78,1
+CUST01419,Active Casuals,41,1,1111.02,0
+CUST01420,Loyal at Risk,67,3,2895.91,0
+CUST01421,High-Intent Abandoners,46,1,1155.37,1
+CUST01422,Frustrated Escalators,58,3,1353.3,0
+CUST01423,Active Casuals,41,2,840.35,0
+CUST01424,Dormant One-Time Buyers,93,1,2318.97,0
+CUST01425,Dormant One-Time Buyers,48,1,1148.76,1
+CUST01426,Active Casuals,24,1,872.32,0
+CUST01427,Frustrated Escalators,5,4,2185.26,0
+CUST01428,High-Intent Abandoners,51,1,888.61,0
+CUST01429,Completely Detached,53,2,1434.61,0
+CUST01430,Frustrated Escalators,5,3,2362.84,0
+CUST01431,Active Casuals,12,1,903.63,1
+CUST01432,Dormant One-Time Buyers,102,1,410.51,1
+CUST01433,Completely Detached,108,2,1057.64,1
+CUST01434,Core Champions,5,4,1436.17,0
+CUST01435,Completely Detached,186,0,0.0,1
+CUST01436,Active Casuals,20,2,2235.76,0
+CUST01437,Completely Detached,246,0,0.0,1
+CUST01438,Completely Detached,157,2,2087.95,1
+CUST01439,Frustrated Escalators,0,3,4431.7,0
+CUST01440,Frustrated Escalators,6,3,3177.64,0
+CUST01441,Completely Detached,322,0,0.0,1
+CUST01442,Loyal at Risk,105,3,2184.02,0
+CUST01443,Core Champions,20,3,3298.22,0
+CUST01444,Active Casuals,32,2,1096.85,1
+CUST01445,Completely Detached,115,2,1969.1,1
+CUST01446,Dormant One-Time Buyers,132,1,789.48,1
+CUST01447,Active Casuals,18,1,1665.94,0
+CUST01448,Completely Detached,233,0,0.0,1
+CUST01449,Active Casuals,3,2,874.09,0
+CUST01450,Completely Detached,126,2,1429.2,1
+CUST01451,Active Casuals,34,1,1506.43,0
+CUST01452,Dormant One-Time Buyers,116,1,1448.27,1
+CUST01453,Completely Detached,82,2,1354.88,1
+CUST01454,Loyal at Risk,70,3,2311.47,0
+CUST01455,Completely Detached,335,0,0.0,1
+CUST01456,Active Casuals,17,1,1158.71,0
+CUST01457,Completely Detached,248,0,0.0,1
+CUST01458,Dormant One-Time Buyers,52,1,1462.88,1
+CUST01459,Loyal at Risk,68,3,1869.62,0
+CUST01460,Loyal at Risk,128,3,1836.58,1
+CUST01461,Completely Detached,107,2,1214.31,0
+CUST01462,Dormant One-Time Buyers,80,1,388.39,0
+CUST01463,Completely Detached,356,0,0.0,1
+CUST01464,Active Casuals,42,2,1743.4,0
+CUST01465,Active Casuals,10,2,670.57,0
+CUST01466,Completely Detached,56,2,1494.87,1
+CUST01467,Completely Detached,89,2,649.13,1
+CUST01468,Dormant One-Time Buyers,166,1,1034.31,1
+CUST01469,Active Casuals,44,1,1313.43,0
+CUST01470,Completely Detached,241,0,0.0,1
+CUST01471,Loyal at Risk,77,4,2450.75,1
+CUST01472,Core Champions,0,4,2039.77,0
+CUST01473,Loyal at Risk,48,3,2475.68,0
+CUST01474,Frustrated Escalators,61,2,959.29,1
+CUST01475,Dormant One-Time Buyers,114,1,650.36,1
+CUST01476,Dormant One-Time Buyers,127,1,370.67,1
+CUST01477,Loyal at Risk,55,3,1828.06,0
+CUST01478,Core Champions,40,3,3159.76,1
+CUST01479,Core Champions,42,4,1777.74,0
+CUST01480,Completely Detached,347,0,0.0,1
+CUST01481,Completely Detached,122,2,1650.56,1
+CUST01482,Completely Detached,158,2,1073.55,1
+CUST01483,Active Casuals,7,2,783.94,0
+CUST01484,Dormant One-Time Buyers,111,1,568.21,1
+CUST01485,Loyal at Risk,69,3,2973.96,1
+CUST01486,Dormant One-Time Buyers,48,1,770.52,1
+CUST01487,Completely Detached,232,0,0.0,1
+CUST01488,Core Champions,33,3,1749.42,1
+CUST01489,Frustrated Escalators,41,4,5287.87,0
+CUST01490,Completely Detached,122,2,1360.72,1
+CUST01491,Completely Detached,87,2,1889.89,0
+CUST01492,Completely Detached,62,2,2179.26,0
+CUST01493,Active Casuals,10,2,807.45,0
+CUST01494,Completely Detached,265,0,0.0,1
+CUST01495,Loyal at Risk,89,3,2084.73,0
+CUST01496,Active Casuals,16,1,662.11,0
+CUST01497,Core Champions,35,4,2041.04,0
+CUST01498,Frustrated Escalators,12,4,3245.47,0
+CUST01499,Dormant One-Time Buyers,133,1,1510.54,1
+CUST01500,Dormant One-Time Buyers,95,1,269.54,0
+CUST01501,Frustrated Escalators,66,2,646.43,1
+CUST01502,Completely Detached,80,2,1331.42,0
+CUST01503,High-Intent Abandoners,90,1,367.27,1
+CUST01504,Dormant One-Time Buyers,152,1,588.35,1
+CUST01505,Dormant One-Time Buyers,64,1,608.83,0
+CUST01506,Dormant One-Time Buyers,140,1,318.41,1
+CUST01507,Completely Detached,125,2,2311.37,1
+CUST01508,Active Casuals,3,1,845.65,0
+CUST01509,Frustrated Escalators,6,3,1236.7,0
+CUST01510,Completely Detached,132,2,1667.1,1
+CUST01511,Loyal at Risk,88,4,2601.14,0
+CUST01512,Active Casuals,43,1,703.24,0
+CUST01513,Dormant One-Time Buyers,131,1,1062.28,1
+CUST01514,Loyal at Risk,82,3,1466.5,0
+CUST01515,Loyal at Risk,96,3,3057.74,0
+CUST01516,Dormant One-Time Buyers,172,1,421.68,1
+CUST01517,Dormant One-Time Buyers,87,1,628.81,1
+CUST01518,Completely Detached,485,0,0.0,1
+CUST01519,Loyal at Risk,105,3,3216.75,0
+CUST01520,Active Casuals,19,1,333.93,0
+CUST01521,Active Casuals,10,2,1070.14,0
+CUST01522,Dormant One-Time Buyers,68,1,882.29,1
+CUST01523,Core Champions,15,4,3702.28,0
+CUST01524,Frustrated Escalators,19,1,2078.4,0
+CUST01525,Completely Detached,56,2,1514.06,0
+CUST01526,Frustrated Escalators,9,2,2585.39,0
+CUST01527,Completely Detached,326,0,0.0,1
+CUST01528,High-Intent Abandoners,105,1,424.84,1
+CUST01529,Completely Detached,194,0,0.0,1
+CUST01530,Completely Detached,182,0,0.0,1
+CUST01531,Completely Detached,222,0,0.0,1
+CUST01532,Dormant One-Time Buyers,159,1,776.24,1
+CUST01533,Dormant One-Time Buyers,167,1,697.43,1
+CUST01534,Active Casuals,22,1,416.32,0
+CUST01535,Core Champions,8,5,2197.52,0
+CUST01536,Frustrated Escalators,7,1,1059.82,0
+CUST01537,Dormant One-Time Buyers,123,1,355.81,1
+CUST01538,Dormant One-Time Buyers,80,1,346.25,0
+CUST01539,Dormant One-Time Buyers,158,1,643.65,1
+CUST01540,Completely Detached,195,0,0.0,1
+CUST01541,Dormant One-Time Buyers,64,1,626.47,0
+CUST01542,Active Casuals,4,1,382.91,0
+CUST01543,Dormant One-Time Buyers,131,1,1270.64,1
+CUST01544,Completely Detached,113,2,1196.51,0
+CUST01545,Dormant One-Time Buyers,106,1,806.94,1
+CUST01546,Frustrated Escalators,22,2,599.02,0
+CUST01547,Completely Detached,99,2,881.65,1
+CUST01548,Dormant One-Time Buyers,49,1,497.12,0
+CUST01549,Dormant One-Time Buyers,167,1,708.07,1
+CUST01550,Loyal at Risk,109,4,1841.6,1
+CUST01551,Dormant One-Time Buyers,69,1,674.67,0
+CUST01552,Completely Detached,108,2,999.14,1
+CUST01553,Dormant One-Time Buyers,153,1,381.8,1
+CUST01554,Completely Detached,75,2,2807.29,0
+CUST01555,Frustrated Escalators,30,1,329.17,0
+CUST01556,Active Casuals,37,2,729.47,0
+CUST01557,Active Casuals,41,1,452.3,0
+CUST01558,Completely Detached,210,0,0.0,1
+CUST01559,Frustrated Escalators,93,3,1317.97,1
+CUST01560,Active Casuals,8,2,1018.83,0
+CUST01561,Dormant One-Time Buyers,153,1,567.89,1
+CUST01562,Frustrated Escalators,51,2,1271.3,0
+CUST01563,Active Casuals,20,2,1279.74,1
+CUST01564,Completely Detached,236,0,0.0,1
+CUST01565,Active Casuals,41,1,659.77,0
+CUST01566,Active Casuals,5,1,486.05,0
+CUST01567,Completely Detached,345,0,0.0,1
+CUST01568,Dormant One-Time Buyers,178,1,831.95,1
+CUST01569,High-Intent Abandoners,81,1,1205.91,0
+CUST01570,Completely Detached,144,2,551.33,1
+CUST01571,Completely Detached,253,0,0.0,1
+CUST01572,Completely Detached,227,0,0.0,1
+CUST01573,Frustrated Escalators,78,3,2463.27,0
+CUST01574,Completely Detached,161,2,2180.97,1
+CUST01575,Dormant One-Time Buyers,165,1,1350.03,1
+CUST01576,Dormant One-Time Buyers,82,1,1953.76,1
+CUST01577,Dormant One-Time Buyers,107,1,343.71,1
+CUST01578,Active Casuals,10,1,1222.13,0
+CUST01579,Core Champions,45,5,4218.4,1
+CUST01580,Active Casuals,18,2,912.24,0
+CUST01581,Frustrated Escalators,22,3,2148.76,0
+CUST01582,Completely Detached,58,2,1139.38,0
+CUST01583,Completely Detached,261,0,0.0,1
+CUST01584,Active Casuals,0,2,1098.94,0
+CUST01585,Active Casuals,23,1,327.29,1
+CUST01586,Active Casuals,25,1,788.8,0
+CUST01587,Completely Detached,129,2,1403.63,1
+CUST01588,Loyal at Risk,145,3,1959.15,1
+CUST01589,Dormant One-Time Buyers,147,1,460.78,1
+CUST01590,High-Intent Abandoners,129,2,1250.94,1
+CUST01591,Completely Detached,136,2,2478.69,1
+CUST01592,High-Intent Abandoners,117,1,500.86,0
+CUST01593,Active Casuals,30,1,675.24,1
+CUST01594,Active Casuals,43,2,1570.28,0
+CUST01595,Dormant One-Time Buyers,59,1,531.64,0
+CUST01596,Loyal at Risk,60,3,1798.04,0
+CUST01597,Active Casuals,40,1,509.02,0
+CUST01598,Dormant One-Time Buyers,68,1,292.55,0
+CUST01599,Dormant One-Time Buyers,82,1,307.89,1
+CUST01600,Active Casuals,0,1,657.78,1
+CUST01601,Completely Detached,49,2,1021.85,0
+CUST01602,Core Champions,22,3,1334.57,0
+CUST01603,Dormant One-Time Buyers,166,1,455.96,1
+CUST01604,Loyal at Risk,49,3,1407.27,0
+CUST01605,Active Casuals,20,1,1057.43,0
+CUST01606,Dormant One-Time Buyers,180,1,282.09,1
+CUST01607,Dormant One-Time Buyers,155,1,1515.3,1
+CUST01608,Active Casuals,26,1,501.47,0
+CUST01609,Dormant One-Time Buyers,69,1,689.75,1
+CUST01610,Loyal at Risk,69,4,2593.45,0
+CUST01611,Core Champions,28,4,2180.72,0
+CUST01612,Completely Detached,283,0,0.0,1
+CUST01613,Completely Detached,255,0,0.0,1
+CUST01614,Completely Detached,103,2,1352.11,0
+CUST01615,Core Champions,1,3,1862.39,0
+CUST01616,Dormant One-Time Buyers,160,1,1177.41,1
+CUST01617,High-Intent Abandoners,71,2,1632.85,1
+CUST01618,Dormant One-Time Buyers,84,1,426.08,1
+CUST01619,Core Champions,2,3,1148.84,0
+CUST01620,Core Champions,4,4,2409.04,0
+CUST01621,Core Champions,26,3,2561.91,0
+CUST01622,Active Casuals,15,2,888.17,0
+CUST01623,Completely Detached,359,0,0.0,1
+CUST01624,Loyal at Risk,75,4,2439.45,0
+CUST01625,Active Casuals,10,2,679.18,0
+CUST01626,Core Champions,28,3,2085.26,1
+CUST01627,Completely Detached,295,0,0.0,1
+CUST01628,Dormant One-Time Buyers,180,1,399.53,1
+CUST01629,Completely Detached,81,2,1120.0,1
+CUST01630,Core Champions,19,3,3394.53,0
+CUST01631,Core Champions,2,3,2040.85,0
+CUST01632,Active Casuals,6,1,1472.62,1
+CUST01633,Frustrated Escalators,55,2,859.67,0
+CUST01634,Active Casuals,40,1,668.05,1
+CUST01635,Frustrated Escalators,42,2,1322.05,0
+CUST01636,Active Casuals,16,1,310.14,0
+CUST01637,Frustrated Escalators,29,5,4002.06,0
+CUST01638,Active Casuals,31,2,1665.11,0
+CUST01639,Dormant One-Time Buyers,166,1,1450.38,1
+CUST01640,High-Intent Abandoners,105,1,464.57,1
+CUST01641,Dormant One-Time Buyers,101,1,608.86,0
+CUST01642,Core Champions,4,3,3151.98,0
+CUST01643,Completely Detached,182,0,0.0,1
+CUST01644,Completely Detached,118,2,818.79,1
+CUST01645,Loyal at Risk,74,3,2748.62,0
+CUST01646,Loyal at Risk,66,4,2483.29,0
+CUST01647,Core Champions,10,4,3321.39,0
+CUST01648,Dormant One-Time Buyers,150,1,540.77,0
+CUST01649,Completely Detached,243,0,0.0,1
+CUST01650,Dormant One-Time Buyers,102,1,1797.67,0
+CUST01651,Dormant One-Time Buyers,87,1,508.39,1
+CUST01652,Core Champions,40,3,2663.46,0
+CUST01653,Completely Detached,87,2,1706.87,1
+CUST01654,Dormant One-Time Buyers,99,1,1073.19,0
+CUST01655,Active Casuals,13,2,1358.99,1
+CUST01656,Core Champions,9,6,3506.88,0
+CUST01657,Completely Detached,328,0,0.0,1
+CUST01658,Frustrated Escalators,56,4,3534.31,0
+CUST01659,Completely Detached,98,2,1400.57,0
+CUST01660,Active Casuals,6,2,2406.57,0
+CUST01661,Dormant One-Time Buyers,154,1,326.3,1
+CUST01662,Active Casuals,33,2,1004.65,1
+CUST01663,Frustrated Escalators,22,3,2366.8,0
+CUST01664,High-Intent Abandoners,75,1,888.92,1
+CUST01665,Dormant One-Time Buyers,75,1,335.28,1
+CUST01666,Completely Detached,318,0,0.0,1
+CUST01667,Completely Detached,136,2,1307.77,1
+CUST01668,Loyal at Risk,106,3,2195.57,1
+CUST01669,Dormant One-Time Buyers,143,1,406.94,1
+CUST01670,Active Casuals,19,2,2472.29,0
+CUST01671,Frustrated Escalators,79,3,3295.24,0
+CUST01672,Active Casuals,29,2,1440.35,1
+CUST01673,Active Casuals,24,1,489.02,0
+CUST01674,Completely Detached,116,2,936.21,0
+CUST01675,Completely Detached,132,2,1309.95,1
+CUST01676,Dormant One-Time Buyers,133,1,578.91,1
+CUST01677,Core Champions,17,3,1571.06,0
+CUST01678,Dormant One-Time Buyers,50,1,854.48,0
+CUST01679,Active Casuals,29,1,798.11,1
+CUST01680,Active Casuals,36,1,2660.5,0
+CUST01681,Dormant One-Time Buyers,53,1,804.75,0
+CUST01682,Completely Detached,227,0,0.0,1
+CUST01683,Core Champions,26,4,4532.08,0
+CUST01684,Loyal at Risk,63,3,3554.18,0
+CUST01685,Completely Detached,278,0,0.0,1
+CUST01686,Dormant One-Time Buyers,138,1,699.98,1
+CUST01687,Dormant One-Time Buyers,81,1,392.39,1
+CUST01688,Dormant One-Time Buyers,130,1,602.81,1
+CUST01689,High-Intent Abandoners,62,1,1029.49,1
+CUST01690,Dormant One-Time Buyers,70,1,301.13,1
+CUST01691,Dormant One-Time Buyers,89,1,591.46,1
+CUST01692,Dormant One-Time Buyers,176,1,456.23,1
+CUST01693,Active Casuals,33,1,483.01,0
+CUST01694,Active Casuals,38,1,759.46,1
+CUST01695,Loyal at Risk,72,3,1167.59,0
+CUST01696,Dormant One-Time Buyers,127,1,652.34,1
+CUST01697,Completely Detached,62,2,1630.57,0
+CUST01698,Loyal at Risk,68,4,4139.24,0
+CUST01699,Completely Detached,242,0,0.0,1
+CUST01700,Active Casuals,6,2,2044.9,1
+CUST01701,Active Casuals,14,1,388.29,1
+CUST01702,Completely Detached,209,0,0.0,1
+CUST01703,Active Casuals,7,2,2037.61,0
+CUST01704,Dormant One-Time Buyers,47,1,926.37,0
+CUST01705,Core Champions,29,3,1829.77,0
+CUST01706,Frustrated Escalators,6,3,1683.91,0
+CUST01707,Active Casuals,2,2,1446.76,0
+CUST01708,Core Champions,5,3,1319.75,0
+CUST01709,Dormant One-Time Buyers,157,1,484.31,1
+CUST01710,Frustrated Escalators,58,3,1236.27,0
+CUST01711,Completely Detached,110,2,1341.5,0
+CUST01712,Active Casuals,25,1,828.82,0
+CUST01713,Core Champions,41,5,3851.72,1
+CUST01714,Dormant One-Time Buyers,132,1,894.52,1
+CUST01715,Dormant One-Time Buyers,121,1,703.76,1
+CUST01716,Active Casuals,31,2,1884.28,0
+CUST01717,Completely Detached,125,2,2810.44,0
+CUST01718,Loyal at Risk,133,3,1495.2,0
+CUST01719,Dormant One-Time Buyers,148,1,472.14,1
+CUST01720,Core Champions,13,3,1236.77,0
+CUST01721,Active Casuals,38,1,617.29,1
+CUST01722,Dormant One-Time Buyers,59,1,359.06,1
+CUST01723,Core Champions,16,3,2534.09,0
+CUST01724,Active Casuals,39,2,1680.71,1
+CUST01725,Frustrated Escalators,44,1,632.03,1
+CUST01726,Active Casuals,23,1,1507.03,0
+CUST01727,Active Casuals,1,2,845.58,0
+CUST01728,Active Casuals,10,2,1236.25,0
+CUST01729,Frustrated Escalators,8,2,2079.31,0
+CUST01730,Completely Detached,120,2,788.7,1
+CUST01731,Dormant One-Time Buyers,102,1,531.75,1
+CUST01732,Core Champions,9,4,4533.96,0
+CUST01733,Loyal at Risk,92,3,2167.49,1
+CUST01734,Dormant One-Time Buyers,160,1,1515.59,1
+CUST01735,Completely Detached,61,2,1287.08,1
+CUST01736,Frustrated Escalators,13,4,2197.62,0
+CUST01737,Active Casuals,26,1,512.92,0
+CUST01738,Core Champions,39,4,2851.85,0
+CUST01739,Dormant One-Time Buyers,75,1,349.72,0
+CUST01740,Active Casuals,22,1,717.61,0
+CUST01741,Core Champions,29,3,1450.22,0
+CUST01742,High-Intent Abandoners,130,2,890.8,1
+CUST01743,Completely Detached,90,2,1117.05,0
+CUST01744,Dormant One-Time Buyers,111,1,1021.08,0
+CUST01745,Completely Detached,204,0,0.0,1
+CUST01746,Completely Detached,239,0,0.0,1
+CUST01747,Active Casuals,24,1,1498.03,0
+CUST01748,Active Casuals,36,1,150.03,1
+CUST01749,Completely Detached,190,0,0.0,1
+CUST01750,Dormant One-Time Buyers,137,1,556.93,1
+CUST01751,Dormant One-Time Buyers,61,1,332.52,0
+CUST01752,Dormant One-Time Buyers,171,1,516.34,1
+CUST01753,Active Casuals,43,2,912.81,0
+CUST01754,Active Casuals,13,2,806.9,0
+CUST01755,Dormant One-Time Buyers,152,1,738.44,1
+CUST01756,High-Intent Abandoners,90,2,1557.58,0
+CUST01757,Completely Detached,167,2,1856.03,1
+CUST01758,Dormant One-Time Buyers,78,1,411.88,1
+CUST01759,Completely Detached,89,2,1973.57,1
+CUST01760,Loyal at Risk,69,3,2991.54,0
+CUST01761,Loyal at Risk,89,4,3303.61,0
+CUST01762,Dormant One-Time Buyers,66,1,2131.17,0
+CUST01763,Active Casuals,8,1,705.53,1
+CUST01764,Frustrated Escalators,45,3,1471.84,1
+CUST01765,Completely Detached,265,0,0.0,1
+CUST01766,Dormant One-Time Buyers,163,1,561.64,1
+CUST01767,Dormant One-Time Buyers,145,1,488.2,1
+CUST01768,Completely Detached,101,2,1316.76,0
+CUST01769,Completely Detached,55,2,3149.49,0
+CUST01770,Frustrated Escalators,58,3,1327.79,1
+CUST01771,Completely Detached,58,2,1481.07,0
+CUST01772,Completely Detached,254,0,0.0,1
+CUST01773,Completely Detached,196,0,0.0,1
+CUST01774,Loyal at Risk,152,3,2110.43,1
+CUST01775,Frustrated Escalators,49,2,1120.32,0
+CUST01776,Dormant One-Time Buyers,79,1,962.07,1
+CUST01777,Completely Detached,167,2,1872.12,1
+CUST01778,Dormant One-Time Buyers,87,1,512.32,1
+CUST01779,Dormant One-Time Buyers,167,1,1574.84,1
+CUST01780,Active Casuals,5,1,2015.96,0
+CUST01781,Completely Detached,241,0,0.0,1
+CUST01782,Dormant One-Time Buyers,137,1,402.31,1
+CUST01783,Active Casuals,21,2,1070.9,0
+CUST01784,High-Intent Abandoners,67,2,1646.49,0
+CUST01785,Active Casuals,14,1,982.58,0
+CUST01786,Core Champions,23,5,2801.17,0
+CUST01787,Dormant One-Time Buyers,75,1,1770.53,0
+CUST01788,Loyal at Risk,54,3,2627.07,0
+CUST01789,Dormant One-Time Buyers,52,1,341.52,1
+CUST01790,Core Champions,40,3,1750.7,1
+CUST01791,Dormant One-Time Buyers,82,1,287.89,1
+CUST01792,Active Casuals,36,1,821.29,0
+CUST01793,Dormant One-Time Buyers,48,1,1476.12,1
+CUST01794,Active Casuals,26,2,1843.9,0
+CUST01795,Dormant One-Time Buyers,89,1,1266.99,1
+CUST01796,Active Casuals,33,1,500.81,1
+CUST01797,Dormant One-Time Buyers,117,1,1593.85,1
+CUST01798,Dormant One-Time Buyers,103,1,1100.62,1
+CUST01799,Dormant One-Time Buyers,74,1,659.32,1
+CUST01800,Dormant One-Time Buyers,122,1,507.22,1
+CUST01801,Active Casuals,24,1,371.61,1
+CUST01802,Completely Detached,139,2,1118.66,1
+CUST01803,Completely Detached,104,2,1100.86,0
+CUST01804,Dormant One-Time Buyers,177,1,578.62,1
+CUST01805,Active Casuals,37,1,433.16,1
+CUST01806,High-Intent Abandoners,50,1,411.72,0
+CUST01807,Completely Detached,74,2,1672.74,0
+CUST01808,Active Casuals,17,1,234.39,0
+CUST01809,Active Casuals,45,2,2554.61,0
+CUST01810,Active Casuals,28,1,381.71,0
+CUST01811,Loyal at Risk,69,4,3016.58,0
+CUST01812,Core Champions,25,3,2134.42,0
+CUST01813,Frustrated Escalators,22,3,2171.56,0
+CUST01814,Active Casuals,43,1,579.84,0
+CUST01815,Active Casuals,4,1,762.94,0
+CUST01816,Completely Detached,189,0,0.0,1
+CUST01817,Dormant One-Time Buyers,147,1,429.19,1
+CUST01818,Dormant One-Time Buyers,168,1,403.61,1
+CUST01819,Completely Detached,82,2,1750.57,1
+CUST01820,Core Champions,6,3,2242.0,0
+CUST01821,Core Champions,41,3,2654.29,1
+CUST01822,Completely Detached,50,2,2116.75,0
+CUST01823,Active Casuals,32,1,1142.69,0
+CUST01824,Completely Detached,201,0,0.0,1
+CUST01825,Active Casuals,16,1,561.93,0
+CUST01826,Loyal at Risk,57,3,1929.3,1
+CUST01827,Active Casuals,5,2,1217.56,0
+CUST01828,Loyal at Risk,122,3,1876.83,1
+CUST01829,Loyal at Risk,101,3,2668.19,1
+CUST01830,Active Casuals,27,1,258.18,1
+CUST01831,Frustrated Escalators,11,1,448.22,0
+CUST01832,Loyal at Risk,95,3,2313.58,1
+CUST01833,Core Champions,27,4,2563.66,0
+CUST01834,Active Casuals,2,1,715.74,0
+CUST01835,Dormant One-Time Buyers,132,1,710.25,1
+CUST01836,Completely Detached,125,2,1392.01,1
+CUST01837,Dormant One-Time Buyers,76,1,441.28,1
+CUST01838,Completely Detached,64,2,775.96,1
+CUST01839,Core Champions,0,3,1378.5,0
+CUST01840,Dormant One-Time Buyers,101,1,333.12,0
+CUST01841,Core Champions,14,4,2919.05,0
+CUST01842,Dormant One-Time Buyers,161,1,1332.91,1
+CUST01843,Active Casuals,25,1,2211.51,0
+CUST01844,High-Intent Abandoners,125,2,1933.86,0
+CUST01845,Dormant One-Time Buyers,164,1,545.67,1
+CUST01846,Dormant One-Time Buyers,76,1,537.7,1
+CUST01847,Active Casuals,16,1,1293.93,0
+CUST01848,Active Casuals,1,2,2164.85,0
+CUST01849,Active Casuals,34,1,385.85,0
+CUST01850,Active Casuals,28,1,510.71,0
+CUST01851,Completely Detached,355,0,0.0,1
+CUST01852,Dormant One-Time Buyers,48,1,572.93,1
+CUST01853,Dormant One-Time Buyers,153,1,430.99,1
+CUST01854,Completely Detached,150,2,1301.87,1
+CUST01855,Frustrated Escalators,72,2,2034.53,0
+CUST01856,Completely Detached,211,0,0.0,1
+CUST01857,Dormant One-Time Buyers,74,1,257.75,1
+CUST01858,Frustrated Escalators,20,1,522.62,0
+CUST01859,Active Casuals,15,2,1262.4,0
+CUST01860,Frustrated Escalators,1,2,914.93,0
+CUST01861,Active Casuals,1,2,2185.49,0
+CUST01862,Core Champions,9,3,3486.8,0
+CUST01863,Completely Detached,188,0,0.0,1
+CUST01864,Completely Detached,221,0,0.0,0
+CUST01865,Completely Detached,60,2,1418.31,1
+CUST01866,Dormant One-Time Buyers,70,1,510.52,1
+CUST01867,Active Casuals,11,1,663.94,0
+CUST01868,Completely Detached,80,2,1267.91,1
+CUST01869,Loyal at Risk,52,3,1551.23,0
+CUST01870,Completely Detached,91,2,1401.02,0
+CUST01871,Dormant One-Time Buyers,100,1,1448.69,1
+CUST01872,Active Casuals,41,1,817.34,0
+CUST01873,Active Casuals,9,2,1277.58,0
+CUST01874,Active Casuals,31,1,663.19,0
+CUST01875,Dormant One-Time Buyers,74,1,296.55,1
+CUST01876,Dormant One-Time Buyers,143,1,1038.71,1
+CUST01877,Active Casuals,45,2,2170.97,0
+CUST01878,Active Casuals,22,1,314.15,1
+CUST01879,Frustrated Escalators,24,1,709.74,1
+CUST01880,Completely Detached,231,0,0.0,1
+CUST01881,Active Casuals,8,2,1058.59,0
+CUST01882,Completely Detached,219,0,0.0,1
+CUST01883,Frustrated Escalators,5,2,1461.71,0
+CUST01884,Completely Detached,234,0,0.0,1
+CUST01885,Core Champions,6,3,2419.99,0
+CUST01886,Dormant One-Time Buyers,78,1,309.36,1
+CUST01887,Completely Detached,126,2,358.26,1
+CUST01888,Core Champions,27,3,626.1,0
+CUST01889,Completely Detached,71,2,1553.42,0
+CUST01890,Completely Detached,226,0,0.0,1
+CUST01891,Completely Detached,217,0,0.0,1
+CUST01892,Active Casuals,39,1,547.55,0
+CUST01893,Dormant One-Time Buyers,50,1,1501.3,0
+CUST01894,Completely Detached,195,0,0.0,1
+CUST01895,Completely Detached,329,0,0.0,1
+CUST01896,Dormant One-Time Buyers,70,1,177.86,0
+CUST01897,Active Casuals,28,2,1482.82,0
+CUST01898,Completely Detached,218,0,0.0,1
+CUST01899,Completely Detached,53,2,1576.16,1
+CUST01900,Loyal at Risk,75,3,1920.74,0
+CUST01901,Dormant One-Time Buyers,163,1,736.42,1
+CUST01902,Completely Detached,53,2,549.93,0
+CUST01903,Active Casuals,20,2,1434.04,0
+CUST01904,Frustrated Escalators,39,3,2969.43,0
+CUST01905,Frustrated Escalators,2,3,2083.64,0
+CUST01906,Dormant One-Time Buyers,81,1,555.37,0
+CUST01907,Active Casuals,32,2,1249.44,0
+CUST01908,Completely Detached,216,0,0.0,1
+CUST01909,Active Casuals,37,1,825.7,0
+CUST01910,Dormant One-Time Buyers,130,1,554.5,1
+CUST01911,Core Champions,40,3,2463.55,0
+CUST01912,Active Casuals,43,2,1106.5,0
+CUST01913,Dormant One-Time Buyers,78,1,422.52,1
+CUST01914,Completely Detached,83,2,2531.95,0
+CUST01915,Completely Detached,273,0,0.0,1
+CUST01916,Active Casuals,10,2,934.02,0
+CUST01917,Completely Detached,196,0,0.0,1
+CUST01918,Dormant One-Time Buyers,170,1,1508.27,1
+CUST01919,Active Casuals,40,1,328.12,0
+CUST01920,Completely Detached,215,0,0.0,1
+CUST01921,High-Intent Abandoners,75,1,1096.7,1
+CUST01922,Active Casuals,30,1,1747.45,0
+CUST01923,Dormant One-Time Buyers,146,1,493.47,1
+CUST01924,Dormant One-Time Buyers,61,1,371.86,0
+CUST01925,Active Casuals,12,1,448.97,0
+CUST01926,Dormant One-Time Buyers,130,1,449.37,1
+CUST01927,Dormant One-Time Buyers,163,1,1254.25,1
+CUST01928,Active Casuals,6,1,462.37,0
+CUST01929,Dormant One-Time Buyers,163,1,412.99,1
+CUST01930,Active Casuals,19,2,1131.91,0
+CUST01931,Active Casuals,10,2,975.78,0
+CUST01932,Active Casuals,12,1,1359.13,0
+CUST01933,Active Casuals,39,1,457.58,1
+CUST01934,Active Casuals,33,1,585.58,0
+CUST01935,Dormant One-Time Buyers,52,1,308.98,1
+CUST01936,Active Casuals,34,1,300.34,0
+CUST01937,Dormant One-Time Buyers,120,1,383.33,1
+CUST01938,Core Champions,45,3,1299.72,0
+CUST01939,Core Champions,34,4,3249.84,0
+CUST01940,Active Casuals,8,2,1355.74,0
+CUST01941,Loyal at Risk,47,4,2815.2,0
+CUST01942,Completely Detached,249,0,0.0,1
+CUST01943,Loyal at Risk,52,3,3506.41,0
+CUST01944,Active Casuals,13,1,451.76,0
+CUST01945,Dormant One-Time Buyers,118,1,554.68,1
+CUST01946,Dormant One-Time Buyers,118,1,590.95,0
+CUST01947,Completely Detached,123,2,806.74,1
+CUST01948,Dormant One-Time Buyers,170,1,802.25,1
+CUST01949,Dormant One-Time Buyers,136,1,1097.78,1
+CUST01950,Dormant One-Time Buyers,136,1,670.55,1
+CUST01951,Dormant One-Time Buyers,125,1,599.47,1
+CUST01952,Completely Detached,313,0,0.0,1
+CUST01953,Dormant One-Time Buyers,176,1,886.28,1
+CUST01954,Completely Detached,50,2,1200.01,0
+CUST01955,Frustrated Escalators,25,4,1750.78,0
+CUST01956,Dormant One-Time Buyers,78,1,301.98,1
+CUST01957,Completely Detached,210,0,0.0,1
+CUST01958,Dormant One-Time Buyers,113,1,436.01,1
+CUST01959,Active Casuals,9,1,676.52,0
+CUST01960,Active Casuals,25,1,1173.93,0
+CUST01961,Dormant One-Time Buyers,79,1,1265.7,1
+CUST01962,Completely Detached,142,2,1458.09,1
+CUST01963,Dormant One-Time Buyers,113,1,827.54,1
+CUST01964,Active Casuals,15,1,848.15,0
+CUST01965,Completely Detached,196,0,0.0,1
+CUST01966,Dormant One-Time Buyers,49,1,990.76,1
+CUST01967,Frustrated Escalators,28,2,874.98,1
+CUST01968,Dormant One-Time Buyers,59,1,1323.58,1
+CUST01969,Completely Detached,80,2,1641.0,0
+CUST01970,High-Intent Abandoners,84,2,1351.58,0
+CUST01971,Frustrated Escalators,10,2,2559.4,0
+CUST01972,Core Champions,4,5,2355.5,0
+CUST01973,High-Intent Abandoners,89,1,1195.4,0
+CUST01974,Dormant One-Time Buyers,54,1,535.27,0
+CUST01975,Dormant One-Time Buyers,57,1,970.02,0
+CUST01976,Loyal at Risk,100,4,3483.16,0
+CUST01977,Completely Detached,68,2,1844.12,0
+CUST01978,Dormant One-Time Buyers,156,1,549.68,1
+CUST01979,High-Intent Abandoners,61,1,669.46,0
+CUST01980,Active Casuals,1,2,1535.81,0
+CUST01981,High-Intent Abandoners,84,1,1480.4,0
+CUST01982,Active Casuals,36,2,1678.1,0
+CUST01983,Dormant One-Time Buyers,67,1,247.47,0
+CUST01984,Frustrated Escalators,21,6,3972.7,0
+CUST01985,High-Intent Abandoners,75,1,1983.49,0
+CUST01986,Core Champions,5,3,2851.97,0
+CUST01987,Dormant One-Time Buyers,127,1,299.78,1
+CUST01988,Dormant One-Time Buyers,52,1,824.71,0
+CUST01989,Dormant One-Time Buyers,70,1,402.97,1
+CUST01990,Loyal at Risk,59,4,3877.77,1
+CUST01991,Completely Detached,65,2,1375.81,1
+CUST01992,Dormant One-Time Buyers,50,1,1412.07,0
+CUST01993,Core Champions,23,4,2199.04,0
+CUST01994,Dormant One-Time Buyers,83,1,716.99,0
+CUST01995,Dormant One-Time Buyers,144,1,680.4,1
+CUST01996,Completely Detached,206,0,0.0,0
+CUST01997,Active Casuals,23,1,914.23,0
+CUST01998,Core Champions,6,3,2894.07,0
+CUST01999,Completely Detached,70,2,762.25,1
+CUST02000,High-Intent Abandoners,96,1,659.61,1
+CUST02001,Active Casuals,5,1,519.52,0
+CUST02002,Active Casuals,27,2,1975.52,0
+CUST02003,Dormant One-Time Buyers,169,1,225.92,1
+CUST02004,Active Casuals,1,1,1164.15,0
+CUST02005,Active Casuals,7,2,660.44,0
+CUST02006,Dormant One-Time Buyers,99,1,1872.67,0
+CUST02007,Completely Detached,152,2,1436.89,1
+CUST02008,Completely Detached,228,0,0.0,1
+CUST02009,Active Casuals,31,2,2246.02,0
+CUST02010,Completely Detached,97,2,3814.95,0
+CUST02011,Dormant One-Time Buyers,130,1,1055.41,1
+CUST02012,Active Casuals,4,1,397.31,0
+CUST02013,Active Casuals,19,1,496.68,0
+CUST02014,Active Casuals,39,1,585.15,0
+CUST02015,Completely Detached,212,0,0.0,1
+CUST02016,Active Casuals,15,1,359.18,0
+CUST02017,Dormant One-Time Buyers,77,1,260.56,1
+CUST02018,Frustrated Escalators,46,1,873.21,1
+CUST02019,Loyal at Risk,55,3,1976.35,0
+CUST02020,Active Casuals,30,1,1155.61,1
+CUST02021,Frustrated Escalators,9,4,3437.71,0
+CUST02022,Frustrated Escalators,44,1,329.75,0
+CUST02023,Active Casuals,44,1,888.97,1
+CUST02024,Core Champions,1,5,2985.73,0
+CUST02025,Core Champions,44,3,2973.5,0
+CUST02026,Core Champions,34,3,3035.74,0
+CUST02027,Active Casuals,12,2,2518.34,0
+CUST02028,Dormant One-Time Buyers,127,1,701.75,1
+CUST02029,Completely Detached,80,2,1154.39,0
+CUST02030,Core Champions,7,3,1750.15,0
+CUST02031,Completely Detached,167,2,734.56,1
+CUST02032,Completely Detached,342,0,0.0,1
+CUST02033,Dormant One-Time Buyers,112,1,450.77,0
+CUST02034,Active Casuals,13,1,568.26,0
+CUST02035,Loyal at Risk,93,3,2201.39,1
+CUST02036,Active Casuals,38,2,1639.42,0
+CUST02037,Active Casuals,1,1,405.47,1
+CUST02038,Completely Detached,262,0,0.0,1
+CUST02039,Completely Detached,160,2,1167.28,1
+CUST02040,Active Casuals,1,1,686.12,0
+CUST02041,Frustrated Escalators,15,2,3415.75,0
+CUST02042,Loyal at Risk,68,4,2102.49,0
+CUST02043,Active Casuals,10,1,429.28,0
+CUST02044,Active Casuals,0,2,2285.22,0
+CUST02045,Dormant One-Time Buyers,92,1,626.4,1
+CUST02046,Completely Detached,282,0,0.0,1
+CUST02047,Loyal at Risk,61,5,4826.18,0
+CUST02048,Completely Detached,187,0,0.0,1
+CUST02049,Loyal at Risk,81,3,2043.23,0
+CUST02050,Active Casuals,15,2,985.3,0
+CUST02051,Completely Detached,85,2,2426.54,1
+CUST02052,Completely Detached,55,2,2935.75,0
+CUST02053,Completely Detached,61,2,1075.67,0
+CUST02054,Active Casuals,29,1,818.75,0
+CUST02055,Loyal at Risk,73,4,2614.46,0
+CUST02056,Completely Detached,195,0,0.0,1
+CUST02057,Active Casuals,3,1,1572.37,0
+CUST02058,Active Casuals,12,1,1013.35,0
+CUST02059,Loyal at Risk,53,3,2449.99,0
+CUST02060,Frustrated Escalators,23,2,1331.01,1
+CUST02061,Loyal at Risk,102,4,2511.93,0
+CUST02062,Dormant One-Time Buyers,161,1,1113.22,1
+CUST02063,Core Champions,38,4,1973.49,0
+CUST02064,Frustrated Escalators,69,3,2866.45,1
+CUST02065,Dormant One-Time Buyers,172,1,556.57,1
+CUST02066,Frustrated Escalators,48,1,656.93,0
+CUST02067,Loyal at Risk,55,3,5011.96,0
+CUST02068,Active Casuals,7,2,1629.56,0
+CUST02069,Completely Detached,315,0,0.0,1
+CUST02070,Dormant One-Time Buyers,80,1,557.51,1
+CUST02071,Active Casuals,17,1,887.16,0
+CUST02072,Core Champions,35,7,4340.19,1
+CUST02073,Active Casuals,34,1,462.53,1
+CUST02074,Active Casuals,36,1,1003.93,0
+CUST02075,Completely Detached,271,0,0.0,1
+CUST02076,Completely Detached,213,0,0.0,1
+CUST02077,Completely Detached,78,2,869.81,1
+CUST02078,Core Champions,29,4,1815.21,0
+CUST02079,Frustrated Escalators,19,4,1749.94,0
+CUST02080,Dormant One-Time Buyers,178,1,498.21,1
+CUST02081,Completely Detached,166,2,1498.69,1
+CUST02082,Dormant One-Time Buyers,124,1,701.0,1
+CUST02083,Active Casuals,28,2,1606.4,0
+CUST02084,Dormant One-Time Buyers,165,1,481.85,1
+CUST02085,Active Casuals,3,1,682.7,1
+CUST02086,Active Casuals,40,2,1886.35,0
+CUST02087,Active Casuals,14,1,479.82,0
+CUST02088,Frustrated Escalators,41,2,1254.96,1
+CUST02089,Active Casuals,20,1,542.75,0
+CUST02090,Frustrated Escalators,80,1,483.82,1
+CUST02091,Active Casuals,19,1,872.98,0
+CUST02092,Dormant One-Time Buyers,174,1,776.3,1
+CUST02093,Active Casuals,11,2,1202.49,0
+CUST02094,Completely Detached,96,2,1171.49,1
+CUST02095,Dormant One-Time Buyers,163,1,812.55,0
+CUST02096,Active Casuals,5,2,1424.87,1
+CUST02097,Dormant One-Time Buyers,59,1,286.55,0
+CUST02098,Completely Detached,223,0,0.0,1
+CUST02099,Dormant One-Time Buyers,107,1,1106.31,1
+CUST02100,Active Casuals,23,1,407.63,0
+CUST02101,Core Champions,18,5,3983.49,1
+CUST02102,Active Casuals,17,2,1151.43,0
+CUST02103,Active Casuals,44,2,1052.31,1
+CUST02104,Active Casuals,4,1,679.74,0
+CUST02105,Core Champions,15,4,2058.2,0
+CUST02106,Frustrated Escalators,46,2,1477.23,0
+CUST02107,Completely Detached,90,2,1460.48,1
+CUST02108,Frustrated Escalators,9,3,2025.15,0
+CUST02109,Active Casuals,21,2,2251.49,0
+CUST02110,Active Casuals,26,2,1374.82,0
+CUST02111,Completely Detached,184,0,0.0,1
+CUST02112,Completely Detached,335,0,0.0,1
+CUST02113,Completely Detached,194,0,0.0,1
+CUST02114,Dormant One-Time Buyers,111,1,252.74,1
+CUST02115,Completely Detached,277,0,0.0,0
+CUST02116,Dormant One-Time Buyers,151,1,656.01,1
+CUST02117,Dormant One-Time Buyers,92,1,1497.9,0
+CUST02118,Dormant One-Time Buyers,93,1,1687.7,1
+CUST02119,Frustrated Escalators,44,3,2881.38,0
+CUST02120,Core Champions,41,4,2688.43,0
+CUST02121,Active Casuals,23,1,467.21,0
+CUST02122,Completely Detached,244,0,0.0,0
+CUST02123,Dormant One-Time Buyers,108,1,448.88,0
+CUST02124,Active Casuals,40,2,995.22,0
+CUST02125,Dormant One-Time Buyers,140,1,321.85,1
+CUST02126,Completely Detached,206,0,0.0,1
+CUST02127,Completely Detached,210,0,0.0,1
+CUST02128,Active Casuals,41,1,1406.44,1
+CUST02129,Dormant One-Time Buyers,90,1,787.79,1
+CUST02130,Completely Detached,84,2,1106.1,1
+CUST02131,Loyal at Risk,93,3,1836.28,0
+CUST02132,Active Casuals,0,1,585.94,0
+CUST02133,Core Champions,33,4,3704.23,0
+CUST02134,Completely Detached,192,0,0.0,0
+CUST02135,Dormant One-Time Buyers,66,1,1006.67,1
+CUST02136,Dormant One-Time Buyers,84,1,1483.04,1
+CUST02137,Completely Detached,47,2,1833.41,0
+CUST02138,Completely Detached,194,0,0.0,1
+CUST02139,Active Casuals,28,1,440.82,0
+CUST02140,Active Casuals,30,1,624.38,0
+CUST02141,High-Intent Abandoners,77,2,2337.84,1
+CUST02142,Dormant One-Time Buyers,79,1,1330.95,1
+CUST02143,Dormant One-Time Buyers,61,1,1023.26,0
+CUST02144,Dormant One-Time Buyers,173,1,1131.2,0
+CUST02145,Dormant One-Time Buyers,111,1,1591.08,1
+CUST02146,Dormant One-Time Buyers,118,1,917.63,1
+CUST02147,Dormant One-Time Buyers,124,1,365.94,1
+CUST02148,Dormant One-Time Buyers,173,1,459.5,0
+CUST02149,Completely Detached,64,2,3065.53,1
+CUST02150,Completely Detached,245,0,0.0,1
+CUST02151,Frustrated Escalators,39,2,2018.88,0
+CUST02152,Dormant One-Time Buyers,109,1,243.22,1
+CUST02153,Completely Detached,78,2,775.08,1
+CUST02154,Loyal at Risk,106,4,3939.57,0
+CUST02155,Completely Detached,197,0,0.0,1
+CUST02156,Completely Detached,214,0,0.0,1
+CUST02157,Dormant One-Time Buyers,48,1,736.31,1
+CUST02158,Loyal at Risk,101,3,1429.2,1
+CUST02159,Core Champions,9,3,1632.0,0
+CUST02160,Frustrated Escalators,3,1,579.07,0
+CUST02161,Dormant One-Time Buyers,153,1,470.02,1
+CUST02162,Core Champions,12,6,3338.24,0
+CUST02163,Completely Detached,123,2,1297.52,1
+CUST02164,Dormant One-Time Buyers,48,1,644.0,0
+CUST02165,Active Casuals,39,2,667.69,0
+CUST02166,Active Casuals,20,1,1010.89,0
+CUST02167,Active Casuals,43,2,1243.12,1
+CUST02168,Dormant One-Time Buyers,165,1,1152.66,1
+CUST02169,Loyal at Risk,94,4,3065.81,0
+CUST02170,Completely Detached,138,2,1462.05,1
+CUST02171,Dormant One-Time Buyers,120,1,1067.07,0
+CUST02172,Core Champions,17,3,2030.86,0
+CUST02173,Frustrated Escalators,0,1,2057.25,0
+CUST02174,Completely Detached,139,2,832.17,0
+CUST02175,Core Champions,31,3,1684.69,0
+CUST02176,Dormant One-Time Buyers,114,1,971.25,1
+CUST02177,Completely Detached,197,0,0.0,1
+CUST02178,Active Casuals,36,2,1144.85,0
+CUST02179,Active Casuals,14,1,475.85,0
+CUST02180,Dormant One-Time Buyers,122,1,606.51,1
+CUST02181,Active Casuals,11,1,908.67,0
+CUST02182,Frustrated Escalators,71,2,1385.99,0
+CUST02183,Completely Detached,51,2,2206.5,1
+CUST02184,Completely Detached,110,2,1434.1,1
+CUST02185,Completely Detached,210,0,0.0,1
+CUST02186,Completely Detached,122,2,1512.69,1
+CUST02187,Completely Detached,217,0,0.0,1
+CUST02188,Dormant One-Time Buyers,125,1,491.48,1
+CUST02189,Loyal at Risk,87,4,2813.78,0
+CUST02190,Completely Detached,101,2,818.83,0
+CUST02191,Dormant One-Time Buyers,158,1,445.44,1
+CUST02192,Active Casuals,9,1,911.64,0
+CUST02193,Active Casuals,18,1,395.16,0
+CUST02194,Completely Detached,67,2,4687.47,0
+CUST02195,Loyal at Risk,119,5,3072.43,1
+CUST02196,Dormant One-Time Buyers,175,1,605.92,1
+CUST02197,Active Casuals,21,1,362.15,1
+CUST02198,Dormant One-Time Buyers,96,1,982.89,1
+CUST02199,Loyal at Risk,96,3,2042.03,1
+CUST02200,Core Champions,3,3,1089.4,0
+CUST02201,Dormant One-Time Buyers,129,1,533.9,1
+CUST02202,Core Champions,2,3,1483.73,0
+CUST02203,Completely Detached,52,2,973.8,0
+CUST02204,Dormant One-Time Buyers,175,1,456.72,1
+CUST02205,Completely Detached,236,0,0.0,0
+CUST02206,Completely Detached,278,0,0.0,1
+CUST02207,Core Champions,29,5,3048.95,0
+CUST02208,Dormant One-Time Buyers,123,1,1036.04,1
+CUST02209,Active Casuals,22,2,890.68,0
+CUST02210,Dormant One-Time Buyers,154,1,1211.39,1
+CUST02211,Active Casuals,5,1,1286.02,0
+CUST02212,Dormant One-Time Buyers,52,1,619.75,1
+CUST02213,Core Champions,43,3,1948.15,1
+CUST02214,Completely Detached,213,0,0.0,1
+CUST02215,Active Casuals,38,1,362.55,0
+CUST02216,Frustrated Escalators,90,1,1336.58,1
+CUST02217,Active Casuals,42,1,586.15,0
+CUST02218,Core Champions,26,3,2812.75,0
+CUST02219,Active Casuals,39,1,484.4,1
+CUST02220,Dormant One-Time Buyers,70,1,366.62,0
+CUST02221,Active Casuals,34,1,682.97,1
+CUST02222,Frustrated Escalators,92,1,836.55,1
+CUST02223,Active Casuals,10,1,764.96,0
+CUST02224,Completely Detached,197,0,0.0,1
+CUST02225,Completely Detached,251,0,0.0,0
+CUST02226,Frustrated Escalators,49,4,1862.57,0
+CUST02227,Active Casuals,28,1,778.26,1
+CUST02228,Completely Detached,87,2,1733.9,1
+CUST02229,Completely Detached,75,2,1770.82,0
+CUST02230,Active Casuals,24,1,388.37,1
+CUST02231,Dormant One-Time Buyers,68,1,611.42,0
+CUST02232,Active Casuals,0,1,327.98,0
+CUST02233,Dormant One-Time Buyers,94,1,515.82,0
+CUST02234,High-Intent Abandoners,169,1,880.11,1
+CUST02235,Dormant One-Time Buyers,52,1,221.66,1
+CUST02236,Dormant One-Time Buyers,145,1,734.52,1
+CUST02237,Active Casuals,38,2,841.55,0
+CUST02238,Frustrated Escalators,57,6,3352.75,1
+CUST02239,Active Casuals,45,1,576.85,1
+CUST02240,Active Casuals,19,1,2577.76,0
+CUST02241,Loyal at Risk,114,4,3532.06,1
+CUST02242,Dormant One-Time Buyers,130,1,404.78,1
+CUST02243,Completely Detached,133,2,1888.92,1
+CUST02244,Core Champions,5,3,1772.31,0
+CUST02245,Completely Detached,83,2,2156.53,1
+CUST02246,Loyal at Risk,153,3,2005.87,1
+CUST02247,Dormant One-Time Buyers,55,1,533.22,0
+CUST02248,Dormant One-Time Buyers,93,1,1245.24,1
+CUST02249,Frustrated Escalators,75,1,502.63,1
+CUST02250,Frustrated Escalators,15,2,878.2,0
+CUST02251,Completely Detached,182,0,0.0,1
+CUST02252,Dormant One-Time Buyers,62,1,748.51,1
+CUST02253,Loyal at Risk,67,6,4749.22,0
+CUST02254,Dormant One-Time Buyers,91,1,321.87,1
+CUST02255,Active Casuals,15,1,485.28,0
+CUST02256,Active Casuals,42,1,554.27,0
+CUST02257,Dormant One-Time Buyers,60,1,791.33,1
+CUST02258,High-Intent Abandoners,198,0,0.0,1
+CUST02259,Active Casuals,42,2,917.25,0
+CUST02260,Dormant One-Time Buyers,69,1,494.75,1
+CUST02261,Loyal at Risk,55,3,2248.93,1
+CUST02262,Completely Detached,97,2,1826.68,1
+CUST02263,Dormant One-Time Buyers,118,1,385.7,0
+CUST02264,Active Casuals,45,2,1550.17,0
+CUST02265,Active Casuals,31,1,280.88,1
+CUST02266,Active Casuals,20,1,563.66,0
+CUST02267,Completely Detached,207,0,0.0,0
+CUST02268,Dormant One-Time Buyers,167,1,499.76,1
+CUST02269,Core Champions,7,4,3854.66,0
+CUST02270,Completely Detached,91,2,1121.39,0
+CUST02271,Dormant One-Time Buyers,119,1,1102.16,0
+CUST02272,Frustrated Escalators,59,3,1907.8,0
+CUST02273,Dormant One-Time Buyers,163,1,1057.96,1
+CUST02274,Frustrated Escalators,70,1,636.94,1
+CUST02275,Active Casuals,21,1,270.79,0
+CUST02276,Completely Detached,265,0,0.0,0
+CUST02277,Completely Detached,218,0,0.0,1
+CUST02278,Dormant One-Time Buyers,116,1,217.79,1
+CUST02279,Core Champions,21,3,2624.92,0
+CUST02280,Dormant One-Time Buyers,145,1,1244.85,1
+CUST02281,Completely Detached,120,2,1698.68,1
+CUST02282,Frustrated Escalators,7,1,300.59,1
+CUST02283,Dormant One-Time Buyers,132,1,272.29,1
+CUST02284,Core Champions,35,3,1867.55,1
+CUST02285,Active Casuals,19,1,903.8,0
+CUST02286,Completely Detached,242,0,0.0,1
+CUST02287,Completely Detached,100,2,4208.86,0
+CUST02288,Loyal at Risk,58,3,2146.98,0
+CUST02289,Loyal at Risk,93,3,2844.33,0
+CUST02290,Loyal at Risk,76,3,3009.11,0
+CUST02291,Completely Detached,214,0,0.0,1
+CUST02292,Active Casuals,4,2,1017.41,1
+CUST02293,Completely Detached,287,0,0.0,1
+CUST02294,Frustrated Escalators,19,2,785.84,0
+CUST02295,Active Casuals,24,2,958.62,0
+CUST02296,High-Intent Abandoners,73,1,576.15,0
+CUST02297,Active Casuals,27,1,389.45,1
+CUST02298,Loyal at Risk,100,3,2204.46,1
+CUST02299,High-Intent Abandoners,101,1,1062.37,0
+CUST02300,Loyal at Risk,104,3,3051.79,0
+CUST02301,Loyal at Risk,126,3,1446.59,0
+CUST02302,Dormant One-Time Buyers,79,1,587.07,1
+CUST02303,Active Casuals,24,1,590.19,0
+CUST02304,Active Casuals,36,1,385.75,1
+CUST02305,Core Champions,40,3,2660.79,0
+CUST02306,Completely Detached,74,2,2087.32,0
+CUST02307,Active Casuals,24,1,625.48,0
+CUST02308,Dormant One-Time Buyers,116,1,595.88,1
+CUST02309,Completely Detached,562,0,0.0,1
+CUST02310,Active Casuals,25,2,1181.73,0
+CUST02311,Completely Detached,200,0,0.0,1
+CUST02312,Completely Detached,205,0,0.0,1
+CUST02313,Dormant One-Time Buyers,171,1,583.08,0
+CUST02314,Active Casuals,0,1,443.94,0
+CUST02315,Active Casuals,39,2,952.22,0
+CUST02316,Active Casuals,17,1,552.35,0
+CUST02317,Core Champions,1,6,5693.1,0
+CUST02318,Dormant One-Time Buyers,85,1,514.56,0
+CUST02319,Active Casuals,36,1,1156.63,0
+CUST02320,Completely Detached,97,2,519.24,1
+CUST02321,Completely Detached,172,2,721.34,1
+CUST02322,Active Casuals,38,2,1583.24,0
+CUST02323,Dormant One-Time Buyers,84,1,602.85,1
+CUST02324,Dormant One-Time Buyers,178,1,347.75,1
+CUST02325,Core Champions,14,3,1378.42,0
+CUST02326,Active Casuals,14,1,831.86,0
+CUST02327,Dormant One-Time Buyers,160,1,308.94,1
+CUST02328,Active Casuals,13,1,639.75,0
+CUST02329,Loyal at Risk,90,3,2353.05,0
+CUST02330,Loyal at Risk,75,4,5029.91,0
+CUST02331,Active Casuals,11,2,2708.4,0
+CUST02332,Active Casuals,17,2,3382.53,0
+CUST02333,Active Casuals,0,1,648.38,0
+CUST02334,Active Casuals,13,1,1812.0,0
+CUST02335,Active Casuals,40,2,902.71,0
+CUST02336,High-Intent Abandoners,78,2,777.17,0
+CUST02337,Active Casuals,13,1,1911.28,0
+CUST02338,Active Casuals,31,2,1594.45,0
+CUST02339,Frustrated Escalators,31,5,3093.07,0
+CUST02340,Frustrated Escalators,28,5,3931.17,0
+CUST02341,Active Casuals,31,1,490.32,0
+CUST02342,Completely Detached,57,2,1718.39,0
+CUST02343,Active Casuals,24,1,1077.84,0
+CUST02344,Active Casuals,19,1,536.58,1
+CUST02345,Active Casuals,33,1,1676.2,0
+CUST02346,Frustrated Escalators,16,3,1415.13,0
+CUST02347,Dormant One-Time Buyers,92,1,1102.94,0
+CUST02348,Dormant One-Time Buyers,115,1,2063.46,0
+CUST02349,Loyal at Risk,54,3,1811.6,0
+CUST02350,Loyal at Risk,132,3,3619.51,0
+CUST02351,Completely Detached,239,0,0.0,1
+CUST02352,Active Casuals,8,2,1349.29,0
+CUST02353,Dormant One-Time Buyers,150,1,828.36,0
+CUST02354,Active Casuals,19,1,666.97,0
+CUST02355,Active Casuals,9,1,293.2,0
+CUST02356,Active Casuals,34,2,1160.46,0
+CUST02357,Core Champions,30,3,1999.73,0
+CUST02358,Dormant One-Time Buyers,72,1,1296.04,1
+CUST02359,Active Casuals,28,2,1800.68,0
+CUST02360,Active Casuals,39,2,830.94,1
+CUST02361,Active Casuals,43,1,430.86,1
+CUST02362,Active Casuals,20,2,2072.46,0
+CUST02363,Active Casuals,20,2,2190.38,0
+CUST02364,Completely Detached,153,2,1091.09,0
+CUST02365,Core Champions,9,5,4018.01,0
+CUST02366,Completely Detached,219,0,0.0,0
+CUST02367,Loyal at Risk,70,3,2102.99,0
+CUST02368,Dormant One-Time Buyers,157,1,1107.44,1
+CUST02369,Active Casuals,22,1,377.41,0
+CUST02370,Active Casuals,21,2,1278.67,0
+CUST02371,Core Champions,44,3,1863.01,0
+CUST02372,Active Casuals,23,1,898.39,0
+CUST02373,Active Casuals,7,2,1336.68,0
+CUST02374,Dormant One-Time Buyers,80,1,158.59,0
+CUST02375,Dormant One-Time Buyers,81,1,530.02,0
+CUST02376,Active Casuals,4,2,1078.26,0
+CUST02377,Active Casuals,32,2,1996.97,0
+CUST02378,Active Casuals,2,2,1141.79,0
+CUST02379,Dormant One-Time Buyers,112,1,588.32,1
+CUST02380,Dormant One-Time Buyers,136,1,331.92,1
+CUST02381,Active Casuals,4,1,798.67,0
+CUST02382,Completely Detached,89,2,1493.47,0
+CUST02383,Dormant One-Time Buyers,108,1,424.58,1
+CUST02384,Completely Detached,68,2,1501.14,0
+CUST02385,Active Casuals,27,1,873.79,0
+CUST02386,Active Casuals,0,2,1758.17,0
+CUST02387,High-Intent Abandoners,97,1,324.03,0
+CUST02388,Dormant One-Time Buyers,49,1,2614.56,0
+CUST02389,Completely Detached,125,2,918.52,1
+CUST02390,Completely Detached,282,0,0.0,1
+CUST02391,Dormant One-Time Buyers,52,1,767.26,1
+CUST02392,Completely Detached,96,2,1468.46,1
+CUST02393,Dormant One-Time Buyers,122,1,483.18,0
+CUST02394,Core Champions,38,4,3939.27,0
+CUST02395,Completely Detached,364,0,0.0,1
+CUST02396,Dormant One-Time Buyers,114,1,553.88,1
+CUST02397,High-Intent Abandoners,58,1,451.68,0
+CUST02398,Completely Detached,49,2,1168.26,0
+CUST02399,Completely Detached,276,0,0.0,1
+CUST02400,Dormant One-Time Buyers,110,1,524.67,1
