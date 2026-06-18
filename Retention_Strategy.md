@@ -1,3 +1,7 @@
+# Retention Strategy
+
+
+
 To maximize marketing ROI and minimize margin dilution, the company must avoid generic, one-size-fits-all promotions. Each of the seven customer segments requires a highly specific, targeted retention action aligned with their financial value, behavioral habits, and risk drivers.
 
 ### 1. Core Champions
@@ -22,7 +26,7 @@ To maximize marketing ROI and minimize margin dilution, the company must avoid g
 
 - **Retention Action:** **High-Value Win-Back Campaigns & Predictive Replenishment Offers**
 
-- **Justification:** These are historically high-value, repeat buyers (averaging $3.37$ orders and $\$2,481.58$ in spend) who have suddenly gone quiet ($>45$ days of inactivity), causing their churn risk to rise to **$29.11\%$**. They require immediate attention. Launch a structured win-back email sequence featuring personalized re-engagement incentives (e.g., "We miss you—take $20\%$ off your favorite routine") or introduce automatic product replenishment options based on standard product lifecycles.
+- **Justification:** These are historically high-value, repeat buyers (averaging $3.37$ orders and $Rs 2,481.58$ in spend) who have suddenly gone quiet ($>45$ days of inactivity), causing their churn risk to rise to **$29.11\%$**. They require immediate attention. Launch a structured win-back email sequence featuring personalized re-engagement incentives (e.g., "We miss you—take $20\%$ off your favorite routine") or introduce automatic product replenishment options based on standard product lifecycles.
 
 ### 5. High-Intent Abandoners
 
@@ -42,57 +46,55 @@ To maximize marketing ROI and minimize margin dilution, the company must avoid g
 
 - **Justification:** This segment has a high **$74.64\%$ churn rate** and has been inactive for an average of **$178$ days**. Winning back these accounts is highly difficult and expensive. To optimize your budget, stop spending paid advertising dollars on this group and remove them from lookalike audiences. Limit outreach to low-cost, low-frequency email check-ins ("Are you still interested?") to clean your subscriber list and protect your email sender reputation.
 
-
-
 To maximize the return on investment (ROI) and prevent margin dilution, we must design a **Value-Optimized Retention Budget Allocation Framework**.
 
-Let us assume a constrained, limited campaign budget of **$15,000**. Based on our previous exploratory data analysis, the company's past marketing strategy was highly inefficient, spending an identical baseline average ($\approx \$18.50$) across all users regardless of their value or specific risk tier.
+Let us assume a constrained, limited campaign budget of **$15,000$**. Based on our previous exploratory data analysis, the company's past marketing strategy was highly inefficient, spending an identical baseline average ($\approx \$18.50$) across all users regardless of their value or specific risk tier.
 
 To correct this, our budget allocation follows a clear mathematical philosophy: **Prioritize customers with high lifetime value (LTV) who are showing clear signs of slipping, while ignoring naturally secure accounts and avoiding wasting money on long-dormant accounts that are expensive to win back.**
 
 ### Campaign Budget Allocation Strategy Summary
 
-| **Priority Rank** | **Customer Segment**        | **Share of Base** | **Total Customers** | **Churn Risk** | **Projected Strategy / Intervention Cost**    | **Allocated Budget**   | **Cumulative Spend** |
-| ----------------- | --------------------------- | ----------------- | ------------------- | -------------- | --------------------------------------------- | ---------------------- | -------------------- |
-| **1**             | **Loyal at Risk**           | $6.58\%$          | 158                 | **$29.11\%$**  | High-Touch Win-Back Incentive ($25 / user)    | **$3,950**             | $3,950               |
-| **2**             | **Frustrated Escalators**   | $8.42\%$          | 202                 | **$30.69\%$**  | Support Concierge Route ($15 / user overhead) | **$3,030**             | $6,980               |
-| **3**             | **Active Casuals**          | $25.67\%$         | 616                 | **$18.18\%$**  | Automated Cross-Category Nudge ($10 / user)   | **$6,160**             | $13,140              |
-| **4**             | **High-Intent Abandoners**  | $4.00\%$          | 96                  | **$47.92\%$**  | Automated Cart Recovery Trigger ($15 / user)  | **$1,440**             | **$14,580**          |
-| **5**             | **Core Champions**          | $8.38\%$          | 201                 | **$8.46\%$**   | Non-Monetary VIP Perks ($0 Direct Cost)       | **$0**                 | $14,580              |
-| **6**             | **Dormant One-Time Buyers** | $23.79\%$         | 571                 | **$75.13\%$**  | Zero-Cost Automated Email Tracking Sequence   | **$420** *(Remaining)* | $15,000              |
-| **7**             | **Completely Detached**     | $23.17\%$         | 556                 | **$74.64\%$**  | **Complete Paid Marketing Suppression**       | **$0**                 | $15,000              |
+| **Priority Rank** | **Customer Segment**        | **Share of Base** | **Total Customers** | **Churn Risk** | **Projected Strategy / Intervention Cost**    | **Allocated Budget (Rs)** | **Cumulative Spend (Rs)** |
+| ----------------- | --------------------------- | ----------------- | ------------------- | -------------- | --------------------------------------------- | ------------------------- | ------------------------- |
+| **1**             | **Loyal at Risk**           | $6.58\%$          | 158                 | **$29.11\%$**  | High-Touch Win-Back Incentive ($25 / user)    | **3,950**                 | 3,950                     |
+| **2**             | **Frustrated Escalators**   | $8.42\%$          | 202                 | **$30.69\%$**  | Support Concierge Route ($15 / user overhead) | **3,030**                 | 6,980                     |
+| **3**             | **Active Casuals**          | $25.67\%$         | 616                 | **$18.18\%$**  | Automated Cross-Category Nudge ($10 / user)   | **6,160**                 | 13,140                    |
+| **4**             | **High-Intent Abandoners**  | $4.00\%$          | 96                  | **$47.92\%$**  | Automated Cart Recovery Trigger ($15 / user)  | **1,440**                 | **14,580**                |
+| **5**             | **Core Champions**          | $8.38\%$          | 201                 | **$8.46\%$**   | Non-Monetary VIP Perks ($0 Direct Cost)       | **0**                     | 14,580                    |
+| **6**             | **Dormant One-Time Buyers** | $23.79\%$         | 571                 | **$75.13\%$**  | Zero-Cost Automated Email Tracking Sequence   | **420** *(Remaining)*     | 15,000                    |
+| **7**             | **Completely Detached**     | $23.17\%$         | 556                 | **$74.64\%$**  | **Complete Paid Marketing Suppression**       | **0**                     | 15,000                    |
 
 ### In-Depth Segment Prioritization Logic
 
 #### Priority 1: Loyal at Risk (High LTV Rescue)
 
-- **Allocation Logic:** These are your historical high-value, repeat buyers ($\ge 3$ orders, averaging $\$2,481.58$ in past spend) who have gone transactionally silent for over 45 days. They are slipping away right now.
+- **Allocation Logic:** These are your historical high-value, repeat buyers ($\ge 3$ orders, averaging $Rs. 2,481.58$ in past spend) who have gone transactionally silent for over 45 days. They are slipping away right now.
 
-- **Budget Action:** Dedicate **$3,950** to fund a premium $25 value incentive (such as a predictive replenishment credit or a high-value store discount code). Rescuing a single customer in this segment saves an account worth thousands of dollars in long-term revenue, delivering the highest immediate return on marketing spend.
+- **Budget Action:** Dedicate **$3,950$** to fund a premium $Rs. 25$ value incentive (such as a predictive replenishment credit or a high-value store discount code). Rescuing a single customer in this segment saves an account worth thousands of dollars in long-term revenue, delivering the highest immediate return on marketing spend.
 
 #### Priority 2: Frustrated Escalators (Operational Defection Prevention)
 
-- **Allocation Logic:** Valuable customers (averaging $\$1,786.94$ in spend) with high complaint volume or long support resolution times. Their elevated $30.69\%$ churn rate is driven by customer service friction, not a loss of interest in the brand.
+- **Allocation Logic:** Valuable customers (averaging $Rs.1,786.94$ in spend) with high complaint volume or long support resolution times. Their elevated $30.69\%$ churn rate is driven by customer service friction, not a loss of interest in the brand.
 
-- **Budget Action:** Allocate **$3,030** ($15 per account) to cover the operational cost of flagging these accounts and routing them to a senior concierge team. This budget funds immediate ticket resolution, proactive telephone outbounds, and service-recovery credits. Resolving their operational blockers protects a highly valuable segment before they decide to leave permanently.
+- **Budget Action:** Allocate **$Rs.3,030$** (Rs. 15 per account) to cover the operational cost of flagging these accounts and routing them to a senior concierge team. This budget funds immediate ticket resolution, proactive telephone outbounds, and service-recovery credits. Resolving their operational blockers protects a highly valuable segment before they decide to leave permanently.
 
 #### Priority 3: Active Casuals (The Core Growth Segment)
 
 - **Allocation Logic:** Healthy, active customers with lower purchase frequency (1-2 orders) who are currently inside a normal purchase window ($\le 45$ days since last order).
 
-- **Budget Action:** Allocate **$6,160** ($10 per user via high-scale, low-cost digital delivery). Our transaction metrics confirm that guiding a user to their 4th purchase drops their churn risk to just $8.11\%$. This mid-tier allocation funds automated cross-category product recommendations to turn single-item trial buyers into high-frequency, long-term customers.
+- **Budget Action:** Allocate **$Rs.6,160$** (Rs.10 per user via high-scale, low-cost digital delivery). Our transaction metrics confirm that guiding a user to their 4th purchase drops their churn risk to just $8.11\%$. This mid-tier allocation funds automated cross-category product recommendations to turn single-item trial buyers into high-frequency, long-term customers.
 
 #### Priority 4: High-Intent Abandoners (Low-Cost, High-Intent Conversion)
 
 - **Allocation Logic:** Accounts that haven't purchased in over 45 days but have registered $\ge 2$ cart abandonment events in the last month. They are actively browsing and building shopping baskets but dropping out at checkout.
 
-- **Budget Action:** Allocate **$1,440** ($15 per user) to deploy automated, multi-channel cart recovery sequences (such as push notifications, SMS alerts, or emails offering free shipping). Because these users are already active on your site, you do not need expensive advertising campaigns. A small, targeted checkout incentive is all it takes to clear the final conversion hurdle.
+- **Budget Action:** Allocate **$Rs. 1,440$** (Rs. 15 per user) to deploy automated, multi-channel cart recovery sequences (such as push notifications, SMS alerts, or emails offering free shipping). Because these users are already active on your site, you do not need expensive advertising campaigns. A small, targeted checkout incentive is all it takes to clear the final conversion hurdle.
 
 #### Priority 5: Core Champions (Non-Monetary Lock-In)
 
-- **Allocation Logic:** Your most active, premium customer base, boasting an incredible average spending of **$\$2,694.39$** and a very low baseline churn rate of **$8.46\%$**.
+- **Allocation Logic:** Your most active, premium customer base, boasting an incredible average spending of **$Rs. 2,694.39$** and a very low baseline churn rate of **$8.46\%$**.
 
-- **Budget Action:** **$0 Direct Capital Allocation.** Because this elite segment is already highly engaged and loyal to the brand, hitting them with standard discount codes is unnecessary and hurts profit margins. Instead, protect their loyalty using non-monetary perks: invite them to premium product testing panels, provide early access to new collections, or offer loyalty tier recognition. This maintains high retention without drawing from your limited $15,000 campaign budget.
+- **Budget Action:** **$Rs. 0$ Direct Capital Allocation.** Because this elite segment is already highly engaged and loyal to the brand, hitting them with standard discount codes is unnecessary and hurts profit margins. Instead, protect their loyalty using non-monetary perks: invite them to premium product testing panels, provide early access to new collections, or offer loyalty tier recognition. This maintains high retention without drawing from your limited $Rs. 15,000$ campaign budget.
 
 #### Priority 6: Dormant One-Time Buyers (Funnel Architecture Fix)
 
